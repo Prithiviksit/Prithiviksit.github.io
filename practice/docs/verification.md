@@ -1,12 +1,12 @@
 # Source and verification record
 
-The app is published at `https://xiaobo-yu.com/practice/`. This record includes the exam-prep expansion and Lectures 19–20.
+The app is published at `https://xiaobo-yu.com/practice/`. The 2026-12-02 release adds seven six-question Final Exam Prep courses from Mock Final C and five questions each for Lectures 23–27: 21 lessons and 112 questions. See [the new answer/source map](final-exam-prep.md).
 
 ## Teaching sources
 
-The curriculum begins with three exam-prep sets of five questions, followed by one five-question topic for each of Lectures 15–20. Exam prep is mapped to Homework 3 and Mock Quizzes 2A/2B in [exam-prep.md](exam-prep.md). The remaining source notes below describe the lecture section. The `Lec*_core.tex` decks determine coverage where available; Lecture 20 uses the core financing concepts in its full `Lec20` deck and its corresponding exercise sheet. the full `Lec*.tex` decks and associated sections of Ross, Westerfield & Jordan, _Fundamentals of Corporate Finance_, 13th edition (`textbook.pdf`) were checked. No `Module` deck contributes to this question set. Slides and textbook pages are not redistributed.
+The curriculum begins with seven Final Exam Prep courses of six questions, followed by three Quiz 2 prep sets of five questions and one five-question topic for each of Lectures 15–20 and 23–27. Exam prep is mapped to Homework 3 and Mock Quizzes 2A/2B in [exam-prep.md](exam-prep.md). The remaining source notes below describe the lecture section. The `Lec*_core.tex` decks determine coverage where available; Lecture 20 uses the core financing concepts in its full `Lec20` deck and its corresponding exercise sheet. the full `Lec*.tex` decks and associated sections of Ross, Westerfield & Jordan, _Fundamentals of Corporate Finance_, 13th edition (`textbook.pdf`) were checked. No `Module` deck contributes to this question set. Slides and textbook pages are not redistributed.
 
-Each exercise is newly written and labeled `original-application`. Authoring records retain the lecture deck/frame or practice sheet/question. Student-facing Related reading shows only the lecture number and textbook chapter(s) for every question, including exam prep. Textbook references name the associated section where relevant. Prediction-market replication and the detailed trading/arbitrage examples are lecture-specific extensions, not falsely attributed to the textbook.
+Lecture and Quiz 2 exercises are newly written and labeled `original-application`. Final Exam Prep converts the original Mock Final C questions and full solutions, labeled `adapted`; its question content and answer choices are preserved. Authoring records retain the lecture deck/frame or practice sheet/question. Student-facing Related reading shows only the lecture number and textbook chapter(s) for every question, including exam prep. Textbook references name the associated section where relevant. Prediction-market replication and the detailed trading/arbitrage examples are lecture-specific extensions, not falsely attributed to the textbook.
 
 | Lecture                    | Core frames used                                                                                                                                        | Associated textbook reading                                                                                 |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -29,11 +29,15 @@ dbe930b01a5593aad0483bc22f91cd0e6a967ea7d40b6649b0d0660d4426fe5b  Lec16_Market_E
 a5813ce416957a7e8b09422f1cb0376d021c5ca9e416294a43115a0fc244b1f8  textbook.pdf
 ```
 
-The current update reads the edited Lecture 19 full/core decks and Lecture 20 deck without changing them. All instructor source files remain untouched.
+The Lecture 19–20 release read the edited lecture decks without changing them. This release reads Mock Final C, the five Lecture 23–27 core decks and exercise sheets, and the textbook. All instructor source files remain untouched.
 
 The new topics, exercise links, assumptions, and source checksums appear in [Lectures 19–20](lectures-19-20.md).
 
 ## Content choices
+
+- Mock Final C is preserved in seven consecutive six-question sets, including decimals, all five choices in Q42, and all four projects in Q40. An independent source audit compares all 42 prompts, choices, marked answers, full solutions, and the project table against the instructor’s local TeX.
+- Lectures 23–27 add 25 questions; all fifteen new lecture numerical answers are whole numbers. Related reading is grounded in the core decks, exercise sheets, and textbook chapters documented in the new source map.
+- All 45 previous questions and their lesson files remain byte-for-byte unchanged. Tests retain old completed records, XP, submitted answers, and an unfinished Lecture 20 draft while completing and resuming six-question final prep.
 
 - Adding Lectures 19–20 preserves completed exam-prep records and unfinished lecture drafts exactly; the new topics are independently accessible. All 35 prior prompts, answers, and IDs are unchanged.
 - Adding exam prep preserves all lecture IDs, completed scores, XP, submitted answers, and unfinished sessions; a regression test compares the saved record before and after reconciling the expanded course.
@@ -48,18 +52,18 @@ The new topics, exercise links, assumptions, and source checksums appear in [Lec
 
 ## Checks performed
 
-`npm test`: 19 tests pass, covering every authored answer, incorrect answers, numerical parsing and tolerance boundaries, permutations, heart deductions, review scheduling, duplicate-submission protection, combos, best scores, reset isolation, invalid content, v1 migration, multiple saved attempts, immutable answer events, adapter boundaries, failed writes, on-demand content loading, platform icon/manifest validity, and PWA resource integrity.
+`npm test`: 20 tests pass, covering every authored answer, incorrect answers, numerical parsing and tolerance boundaries, permutations, heart deductions, review scheduling, duplicate-submission protection, combos, best scores, reset isolation, invalid content, v1 migration, multiple saved attempts, immutable answer events, adapter boundaries, failed writes, on-demand content loading, platform icon/manifest validity, and PWA resource integrity.
 
-`npm run validate`: the manifest and all nine lesson files pass JSON Schema and semantic validation; 45 unique questions cover all five types.
+`npm run validate`: the manifest and all 21 lesson files pass JSON Schema and semantic validation; 112 unique questions cover all five types.
 
-`python3 tests/verify_math.py`: independently verifies all seventeen numerical question answers, compound versus arithmetic returns, arbitrage profit, both payoff-replication states, CAPM premiums, and project hurdle comparisons.
+`python3 tests/verify_math.py`: independently verifies all 42 numerical question answers, including Mock C, MM applications, governance, recovery waterfalls, agency incentives, swaps, and options, as well as, compound versus arithmetic returns, arbitrage profit, both payoff-replication states, CAPM premiums, and project hurdle comparisons.
 
 `npm run test:browser`: passes in Playwright Chromium on macOS. The suite completes the whole course using UI controls and checks:
 
 - Correct and incorrect feedback, explanations, and local KaTeX rendering. Related reading labels use only lecture and chapter numbers, with no filenames or section-title boilerplate.
 - Randomized choices retaining order across reload; unsubmitted choices and numerical drafts resuming after exit, reload, or closing and reopening a tab.
 - Exact cumulative XP, combo bonuses, hearts, zero-heart practice, first-pass scores, and independent lesson access.
-- Five-question lessons without mandatory repetitions, persistent optional review, correct answers clearing the queue, and review not changing lesson best scores.
+- Five- and six-question lessons without mandatory repetitions, persistent optional review, correct answers clearing the queue, and review not changing lesson best scores.
 - Two-step reset, canceled reset preserving progress, and malformed local storage being preserved for recovery.
 - Keyboard selection/Enter, native dialog focus containment, and Escape dismissal.
 - Desktop at 1440 × 1000; mobile at 390 × 844; narrow-layout overflow checks at 320 × 740. The longer replication and project-hurdle scenarios, feedback, math, and expanded source notes were also checked at 320px.
@@ -69,7 +73,7 @@ The new topics, exercise links, assumptions, and source checksums appear in [Lec
 - Changes from another open tab refresh once; resuming does not create a save/reload loop.
 - v1 browser storage migrates without losing XP, scores, or the unfinished draft. Replacing the prior curriculum preserves historical records, archives retired attempts, avoids inflated current mastery/completion counts, and remains stable after reload.
 - A paused review remains resumable after its last correct answer clears the review queue.
-- Cold homepage requests contain no lesson question files or KaTeX. The local test measured approximately 272 KB of uncompressed response bodies including service-worker shell and icon caching; deployment compression and headers can change transfer size.
+- Cold homepage requests contain no lesson question files or KaTeX. The local test measured 284,855 bytes of uncompressed response bodies including service-worker shell and icon caching; deployment compression and headers can change transfer size.
 - Checking and continuing an answer issue zero network requests in the tested flow. All observed application requests are same-origin GETs.
 - Previously opened lessons resume and accept answers after an offline reload. Attempting an unvisited lesson offline shows a retry message, preserves other attempts, and succeeds after reconnection.
 - A separate smoke check at `/site/practice/` verifies nested base paths, JSON fetching, and KaTeX assets.
@@ -78,7 +82,9 @@ The new topics, exercise links, assumptions, and source checksums appear in [Lec
 - The exam-prep release included a targeted Android Chromium and narrow iPhone WebKit pass for all 15 prep questions. The current expansion additionally completes Lectures 19–20 offline in Chromium, checks every new explanation and reading label, and preserves exact saved answers after reload.
 - axe-core WCAG A/AA checks on the desktop path and mobile path, question, feedback, explanation, and matching screens, with no detected violations.
 
-The recorded screenshots were visually inspected. Automated accessibility checks are not a full accessibility audit. Physical iOS/Android installation, the Safari application, and Firefox were not tested. Earlier releases exercised Playwright WebKit with an iPhone viewport. For this Lectures 19–20 update, WebKit stalled before opening a page; a bounded startup diagnostic timed out, so no new iPhone-engine pass is claimed. Chromium verified phone layouts, both new lessons offline, and exact progress after each answer reload. See [PWA verification](pwa-and-packaging.md#verification). Student completion times and learning outcomes have not been measured.
+The current run also verifies the final-prep project table and all five Q42 choices at 320px, checks exact progress after reloading the fifth answered card, and completes all six cards. All 21 lessons load offline without reaching the origin. A simulated installed nine-lesson pack upgrades to all 21 lessons; the twelve new lesson files become available offline while the exact serialized progress record remains unchanged. The static web bundle is under 1 MB uncompressed, excluding development files.
+
+The recorded screenshots were visually inspected. Automated accessibility checks are not a full accessibility audit. Physical iOS/Android installation, the Safari application, and Firefox were not tested. Earlier releases exercised Playwright WebKit with an iPhone viewport. WebKit previously stalled before opening a page; this release uses Chromium and does not claim a new iPhone-engine pass. Chromium verified phone layouts at 390px and 320px, six-question resume, and full-course offline loading. See [PWA verification](pwa-and-packaging.md#verification). Student completion times and learning outcomes have not been measured.
 
 ## Publication boundary
 

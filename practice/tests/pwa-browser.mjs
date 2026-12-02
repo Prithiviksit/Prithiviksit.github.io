@@ -8,7 +8,7 @@ import { createHash } from "node:crypto";
 import { chromium, webkit, devices } from "playwright";
 import { emptyProgress, STORAGE_KEY } from "../js/progress.js";
 import { activateSession, submit, finish } from "../js/logic.js";
-import { root, lessons, lectureLessons } from "./validate.mjs";
+import { root, lessons, lectureLessons, prepLessons } from "./validate.mjs";
 
 const context = { self: {} };
 vm.runInNewContext(
@@ -29,6 +29,16 @@ let generation = 1,
   requests = [];
 function release() {
   const served = new Map(source);
+  // Model the real curriculum expansion: the installed pack has only the old
+  // nine lessons. Successful update must add all twelve newly authored files.
+  if (generation === 1) {
+    const manifestPath = "courses/corporate-finance/course.json";
+    const prior = JSON.parse(served.get(manifestPath).toString());
+    prior.units = prior.units.filter(u => u.id !== "final-exam-prep" && !/^lecture-2[3-7]$/.test(u.id));
+    served.set(manifestPath, Buffer.from(JSON.stringify(prior)));
+    for (const lesson of lessons.filter(l => l.id.startsWith("final-exam-prep-") || /^lec2[3-7]-/.test(l.id)))
+      served.delete(`courses/corporate-finance/${lesson.id}.json`);
+  }
   const assetRelease =
     generation === 1
       ? original.release
@@ -47,8 +57,9 @@ function release() {
           ),
       ),
     );
-  const files = original.files.map((f) => ({
+  const files = original.files.filter(f => served.has(f.path)).map((f) => ({
     ...f,
+    bytes: served.get(f.path).length,
     sha256: createHash("sha256").update(served.get(f.path)).digest("hex"),
   }));
   const version = "test-" + generation;
@@ -215,9 +226,9 @@ try {
     });
     await close(page);
     const state = emptyProgress();
-    activateSession(state, lessons[0], lessons[0].questions);
-    for (let i = 0; i < lessons[0].questions.length; i++) {
-      const q = lessons[0].questions[i];
+    activateSession(state, prepLessons[0], prepLessons[0].questions);
+    for (let i = 0; i < prepLessons[0].questions.length; i++) {
+      const q = prepLessons[0].questions[i];
       state.active.index = i;
       state.active.cards[i].draft =
         q.type === "numerical"
@@ -318,7 +329,7 @@ try {
       .waitFor();
     await ctx.close();
     console.log(
-      "PASS Chromium installability, nested scope, full offline pack, failed/successful updates, unchanged progress, preserved unrelated caches and offline home-screen launch.",
+      "PASS Chromium installability, nested scope, offline pack expansion from 9 to 21 lessons, failed/successful updates, unchanged progress, preserved unrelated caches and offline home-screen launch.",
     );
   } finally {
     await ctx.close();

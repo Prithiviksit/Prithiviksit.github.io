@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { chromium } from "playwright";
-import { root, lessons } from "./validate.mjs";
+import { root, lessons, finalLessons } from "./validate.mjs";
 
 const url = process.env.BASE_URL || "http://127.0.0.1:8765/practice/";
 const screenshots = path.join(root, "test-results");
@@ -17,6 +17,7 @@ const errors = [];
 const questionMap = new Map(
   lessons.flatMap((l) => l.questions).map((q) => [q.id, q]),
 );
+const expectedXP = 52 + lessons.filter(l => l.id !== "lec15-capital-markets").reduce((total, l) => total + l.questions.reduce((xp, _, i) => xp + 10 + Math.min(i, 3) * 2, 0), 0);
 const storageKey = "finpath:corporate-finance";
 const state = (page) =>
   page.evaluate((key) => JSON.parse(localStorage.getItem(key)), storageKey);
@@ -117,9 +118,9 @@ try {
   await noOverflow(page);
   await accessible(page);
   await shot(page, "desktop-path");
-  assert.equal(await page.locator(".exam-prep .lesson-node").count(), 3);
+  assert.equal(await page.locator('[data-unit="exam-prep"] .lesson-node').count(), 3);
   assert.ok(
-    (await page.locator(".exam-scope").textContent()).includes(
+    (await page.locator(".exam-scope").first().textContent()).includes(
       "Not every lecture question or topic will be on the exam",
     ),
   );
@@ -135,6 +136,7 @@ try {
     ),
   );
 
+  assert.equal(await page.locator('[data-unit="final-exam-prep"] .lesson-node').count(), 7);
   assert.equal(await page.locator(".lesson-node:disabled").count(), 0);
   await page.locator('.lesson-node[data-id="lec15-capital-markets"]').click();
   assert.equal(await page.locator("#check-button").isDisabled(), true);
@@ -196,24 +198,25 @@ try {
       const reading = await page.locator(".source-note p").textContent();
       assert.equal(reading, `Lecture ${q.source.lecture} · ${q.source.chapters.length === 1 ? "Chapter" : "Chapters"} ${q.source.chapters.join(", ")}`);
       assert.doesNotMatch(await page.locator("#dialog").textContent(), /\.(tex|pdf)|Ross,|original practice application/i);
+      assert.equal(await page.locator(".katex-error").count(), 0, q.id);
       await page.keyboard.press("Escape");
       await action(page, "continue").click();
     }
     assert.equal((await state(page)).lessons[lesson.id].best, 100);
     await action(page, "nav").click();
   }
-  assert.equal((await state(page)).xp, 52 + (lessons.length - 1) * 68);
+  assert.equal((await state(page)).xp, expectedXP);
   assert.equal((await state(page)).history.length, questionMap.size);
   assert.equal(Object.keys((await state(page)).lessons).length, lessons.length);
   await page.reload();
   await page.locator(".hero").waitFor();
-  assert.equal((await state(page)).xp, 52 + (lessons.length - 1) * 68);
+  assert.equal((await state(page)).xp, expectedXP);
   await page.locator('.sidebar [data-view="progress"]').click();
   assert.equal(await page.locator(".record").count(), lessons.length);
   await action(page, "settings").click();
   await action(page, "reset-step").click();
   await page.keyboard.press("Escape");
-  assert.equal((await state(page)).xp, 52 + (lessons.length - 1) * 68);
+  assert.equal((await state(page)).xp, expectedXP);
   await action(page, "settings").click();
   await action(page, "reset-step").click();
   await action(page, "reset-confirm").click();
@@ -299,6 +302,32 @@ try {
   console.log(
     "PASS mobile at 390px and 320px, zero hearts, review queue, matching errors, dialog focus, no overflow.",
   );
+
+  const finalMobile = await newPage({ width: 320, height: 740 });
+  const fm = finalMobile.page;
+  await fm.locator('.lesson-node[data-id="final-exam-prep-7"]').click();
+  await fm.locator("#question-title").waitFor();
+  assert.equal((await state(fm)).active.cards.length, 6);
+  for (let i = 0; i < 6; i++) {
+    const q = finalLessons[6].questions[i];
+    await check(fm, q);
+    await noOverflow(fm);
+    if (i === 3 || i === 5) {
+      await accessible(fm);
+      await shot(fm, i === 3 ? "mobile-final-project-table" : "mobile-final-five-choices");
+    }
+    if (i === 4) {
+      const saved = await state(fm);
+      await fm.reload();
+      await fm.locator(".feedback").waitFor();
+      assert.deepEqual(await state(fm), saved, "Six-question attempt resumes with checked fifth answer intact");
+    }
+    await action(fm, "continue").click();
+  }
+  assert.equal((await state(fm)).lessons["final-exam-prep-7"].best, 100);
+  assert.equal((await state(fm)).history.length, 6);
+  await finalMobile.context.close();
+  console.log("PASS six-question final prep at 320px, project table, five choices, and exact resume after question five.");
 
   const corrupt = await newPage();
   await corrupt.page.evaluate(

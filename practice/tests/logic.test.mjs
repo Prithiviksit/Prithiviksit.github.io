@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { lessons, course } from "./validate.mjs";
+import { lessons as allLessons, course } from "./validate.mjs";
 import {
   grade,
   parseNumber,
@@ -18,6 +18,7 @@ import {
   STORAGE_KEY,
 } from "../js/progress.js";
 
+const lessons = [...allLessons.filter(l => !l.id.startsWith("final-exam-prep-")), ...allLessons.filter(l => l.id.startsWith("final-exam-prep-"))];
 const all = lessons.flatMap((l) => l.questions);
 const correct = (q) =>
   q.type === "matching"

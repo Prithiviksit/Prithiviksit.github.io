@@ -2659,3 +2659,12 @@ dialog {
     padding: 14px;
   }
 }
+
+/* Keep all lecture map targets readable as the curriculum grows. */
+.learning-grid > div { min-width: 0; }
+.market-scroll {
+  overflow-x: auto;
+  padding: 12px 0;
+  scrollbar-color: #a78bfa #211f36;
+}
+.market-scroll:focus-visible { outline: 2px solid var(--violet); outline-offset: 4px; }

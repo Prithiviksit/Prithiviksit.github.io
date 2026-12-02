@@ -1,0 +1,166 @@
+{
+  "id": "lec24-corporate-governance",
+  "title": "Corporate governance",
+  "description": "Board oversight, proxy votes, takeover defenses, and executive incentives.",
+  "minutes": 5,
+  "icon": "radar",
+  "questions": [
+    {
+      "id": "lec24-board-oversight",
+      "type": "multiple-choice",
+      "topic": "Who monitors management?",
+      "prompt": "Who normally hires and can replace the CEO?",
+      "context": "Use the standard corporate-governance structure covered in the lecture: shareholders elect the board.",
+      "answer": "b",
+      "explanation": "The board of directors oversees management and can replace the CEO.",
+      "detail": "Shareholders choose directors, and directors oversee senior management. A shareholder’s vote helps determine the board; it does not by itself give that shareholder authority to manage the firm.",
+      "misconception": "Ownership and day-to-day management are separate. Even the largest shareholder does not automatically act as the board.",
+      "source": {
+        "file": "Lec24_Corporate_Governance_core.tex",
+        "section": "The Board Is the Inside Check",
+        "kind": "original-application",
+        "lecture": 24,
+        "chapters": [
+          1,
+          8
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 1, 8"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Every shareholder individually."
+        },
+        {
+          "id": "b",
+          "text": "The board of directors."
+        },
+        {
+          "id": "c",
+          "text": "The company’s largest customer."
+        },
+        {
+          "id": "d",
+          "text": "Only the incumbent CEO."
+        }
+      ]
+    },
+    {
+      "id": "lec24-proxy-votes",
+      "type": "numerical",
+      "topic": "Votes without buying shares",
+      "prompt": "What percentage of votes can the activist cast?",
+      "context": "An activist owns 7% of voting shares and receives proxies from owners of another 48%, with no overlap. Assume one vote per share, every share votes, and all proxies authorize support for the activist’s nominees. Enter a percentage.",
+      "answer": 55,
+      "explanation": "55% of votes: the activist’s 7% plus the 48% covered by proxies.",
+      "detail": "Voting support is \\(7\\%+48\\%=55\\%\\). This exceeds a simple majority, though the activist still owns only 7% of the shares. Proxies authorize voting without transferring the economic ownership.",
+      "misconception": "Voting authority is not an acquisition of shares. Do not report 55% ownership.",
+      "source": {
+        "file": "Lec24_Corporate_Governance_core.tex",
+        "section": "Outside Owners Can Replace the Managers",
+        "kind": "original-application",
+        "lecture": 24,
+        "chapters": [
+          8,
+          26
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 8, 26",
+        "exercise": "Exercise_Lec24.tex · Question 3(b)"
+      },
+      "unit": "%",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec24-poison-pill-price",
+      "type": "numerical",
+      "topic": "Poison-pill dilution",
+      "prompt": "What is the share price immediately after the rights are exercised?",
+      "context": "A firm has 12 million shares worth $40 each. A bidder owns 4 million. Each of the other 8 million shares can buy one new share for $20; all exercise. The bidder is excluded. Assume the only change in equity value is the subscription cash and there are no costs.",
+      "answer": 32,
+      "explanation": "$32: equity value becomes $640 million spread over 20 million shares.",
+      "detail": "Initial equity is \\(12(40)=480\\) million. New cash is \\(8(20)=160\\) million. Thus price is \\((480+160)/(12+8)=32\\) dollars. The bidder still has 4 million shares, now 20% of the company.",
+      "misconception": "Include both the new cash and the new shares. A rights issue does not add shares without adding subscription proceeds.",
+      "source": {
+        "file": "Lec24_Corporate_Governance_core.tex",
+        "section": "Outside Owners Can Replace the Managers",
+        "kind": "original-application",
+        "lecture": 24,
+        "chapters": [
+          26
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 26",
+        "exercise": "Exercise_Lec24.tex · Question 1"
+      },
+      "unit": "dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec24-executive-options",
+      "type": "numerical",
+      "topic": "Convex executive pay",
+      "prompt": "What is the CEO’s expected option payout under the gamble?",
+      "context": "A CEO holds 100,000 calls with a $40 strike. A safe project gives a $30 terminal share price. A gamble gives $60 with probability 25% and $10 otherwise. Calculate the gamble’s expected payout in dollars; ignore discounting and exercise costs.",
+      "answer": 500000,
+      "explanation": "$500,000: only the $60 outcome produces a positive option payoff.",
+      "detail": "Each call pays \\(\\max(S_T-40,0)\\). Expected payout is \\(100{,}000[0.25(60-40)+0.75(0)]=500{,}000\\) dollars. The safe project pays the options nothing, so this compensation can favor the gamble even though its expected share price is lower.",
+      "misconception": "Calculate the option payoff in each state before averaging. The option never has a negative exercise payoff.",
+      "source": {
+        "file": "Lec24_Corporate_Governance_core.tex",
+        "section": "The Board Is the Inside Check",
+        "kind": "original-application",
+        "lecture": 24,
+        "chapters": [
+          1,
+          24
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 1, 24",
+        "exercise": "Exercise_Lec24.tex · Question 2"
+      },
+      "unit": "dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec24-takeover-holdout",
+      "type": "multiple-choice",
+      "topic": "The takeover free-rider problem",
+      "prompt": "Why might a small shareholder refuse the $30 offer?",
+      "context": "A bidder’s successful takeover would raise share value from $20 to $35. It offers $30 per share. Assume a small shareholder treats their own tender decision as unable to affect success and can keep their share if the takeover succeeds.",
+      "answer": "a",
+      "explanation": "Holding out preserves a share worth $35 if the takeover succeeds, instead of accepting $30.",
+      "detail": "The small shareholder can benefit from the bidder’s improvement without tendering. When many shareholders reason this way, gaining control becomes difficult. Under the simplified lecture assumptions, offering the full improved value leaves the bidder no surplus.",
+      "misconception": "A holdout hopes other owners will tender. If everyone holds out and control never changes, the improvement does not occur.",
+      "source": {
+        "file": "Lec24_Corporate_Governance_core.tex",
+        "section": "Outside Owners Can Replace the Managers",
+        "kind": "original-application",
+        "lecture": 24,
+        "chapters": [
+          1,
+          26
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 1, 26"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "They can retain a $35 share if others tender and the takeover succeeds."
+        },
+        {
+          "id": "b",
+          "text": "Refusing the offer guarantees the takeover succeeds."
+        },
+        {
+          "id": "c",
+          "text": "A $30 offer is below the current $20 value."
+        },
+        {
+          "id": "d",
+          "text": "Tendering gives them $30 and lets them keep the same share."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "final-exam-prep-5",
+  "title": "Set 5 · Payoffs & protection",
+  "description": "Mock Final C · Questions 25–30. Abandonment, buybacks, priority, agency conflicts, and calls.",
+  "minutes": 5,
+  "icon": "book",
+  "questions": [
+    {
+      "id": "final-c-q25",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q25 · Real option to abandon",
+      "prompt": "Compared with an otherwise identical project without the right to sell, what happens to value?",
+      "context": "Lando can sell a mining facility for a fixed salvage value if future demand is weak, but may continue operating if demand is strong. He pays no additional upfront cost for this right, which imposes no obligation to sell.",
+      "answer": "b",
+      "explanation": "The right to abandon adds an option without removing the original operating choices.",
+      "detail": "The right to abandon adds an option without removing the original operating choices. It can protect value in weak-demand states, but cannot guarantee that benefits exceed the initial investment cost.",
+      "misconception": "A right to abandon is optional. It adds flexibility but does not guarantee positive project NPV.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 25",
+        "kind": "adapted",
+        "lecture": 27,
+        "chapters": [
+          24
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 24"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Value falls because Lando must abandon the facility in every state."
+        },
+        {
+          "id": "b",
+          "text": "Value cannot fall and may rise because he can choose the more valuable alternative."
+        },
+        {
+          "id": "c",
+          "text": "Value is unchanged because only stock options have value."
+        },
+        {
+          "id": "d",
+          "text": "The project is guaranteed to have positive NPV regardless of its initial cost."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q26",
+      "type": "numerical",
+      "topic": "Mock C · Q26 · Shares retired in a debt-financed repurchase",
+      "prompt": "How many million shares does it repurchase?",
+      "context": "Corellian Engineering is initially all-equity financed, with equity worth $720 million and 36 million shares outstanding. It borrows $180 million at fair value and uses all proceeds to repurchase shares at the pre-transaction fair price. Assume perfect capital markets without taxes or financial-distress costs and unchanged operations.",
+      "answer": 9,
+      "explanation": "9 million shares: $180 million repurchased at $20 per share.",
+      "detail": "The initial share price is \\(720/36=\\$20\\). The firm repurchases \\(180/20=9\\) million shares.",
+      "misconception": "Compute the fair share price first; the debt amount is not the number of shares repurchased.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 26",
+        "kind": "adapted",
+        "lecture": 23,
+        "chapters": [
+          16,
+          17
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 16, 17"
+      },
+      "unit": "million shares",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "final-c-q27",
+      "type": "numerical",
+      "topic": "Mock C · Q27 · Residual equity recovery under strict priority",
+      "prompt": "How much do common shareholders receive?",
+      "context": "After all bankruptcy costs and priority expenses, Jabba Freight has $230 million to distribute. It owes $150 million of senior unsecured debt and $60 million of subordinated debt, with no other claims ahead of common equity. Assume strict priority and no additional interest obligations.",
+      "answer": 20,
+      "explanation": "$20 million: shareholders receive the residual after both debt classes are paid in full.",
+      "detail": "Both debt classes are paid in full first. Common shareholders receive the residual \\(230-150-60=\\$20\\) million.",
+      "misconception": "Equity receives the residual only after both debt classes are fully paid under the stated priority rule.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 27",
+        "kind": "adapted",
+        "lecture": 25,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 16"
+      },
+      "unit": "million dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "final-c-q28",
+      "type": "numerical",
+      "topic": "Mock C · Q28 · Creditor payoff under shareholders' project choice",
+      "prompt": "If shareholders maximize their expected payoff, what is creditors' expected payoff from the chosen project?",
+      "context": "Imperial Labs chooses between equal-cost projects: Beacon pays $180 for certain next year; Hyperdrive pays $300 or $20 with equal probability. The chosen project generates the firm's only payoff, and existing debt of $120 is due next year. Assume limited liability, no bankruptcy costs, risk-neutral investors, and a zero discount rate.",
+      "answer": 70,
+      "explanation": "$70: equity chooses Hyperdrive, whose creditor payoffs are $120 and $20 with equal probability.",
+      "detail": "Equity receives $60 under Beacon and expects \\(0.5(300-120)=\\$90\\) under Hyperdrive, so shareholders choose Hyperdrive. Creditors then expect \\(0.5(120)+0.5(20)=\\$70\\).",
+      "misconception": "Choose the project using equity’s residual payoff before calculating what creditors receive.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 28",
+        "kind": "adapted",
+        "lecture": 26,
+        "chapters": [
+          24,
+          25
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 24, 25"
+      },
+      "unit": "dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "final-c-q29",
+      "type": "numerical",
+      "topic": "Mock C · Q29 · Creditor benefit from a new project",
+      "prompt": "If shareholders fund the project, by how much does the value of existing debt increase?",
+      "context": "Without new investment, Kessel Robotics' assets pay $160 or $40 next year with equal probability. Existing debt of $100 is due then. A project costs shareholders $35 today and adds $50 to the payoff in each state; debt terms remain fixed. Assume limited liability, no bankruptcy costs, risk-neutral investors, and a zero discount rate.",
+      "answer": 25,
+      "explanation": "$25: the existing debt rises in value from $70 to $95.",
+      "detail": "Creditors initially expect \\(0.5(100)+0.5(40)=\\$70\\). With investment they expect \\(0.5(100)+0.5(90)=\\$95\\), an increase of $25. The project's total NPV is \\(50-35=\\$15\\), so existing shareholders lose $10 net of their contribution despite the positive total NPV.",
+      "misconception": "The project’s total NPV and the increase in the existing debt’s value are different quantities.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 29",
+        "kind": "adapted",
+        "lecture": 26,
+        "chapters": [
+          24,
+          25
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 24, 25"
+      },
+      "unit": "dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "final-c-q30",
+      "type": "numerical",
+      "topic": "Mock C · Q30 · Hedged input cost when calls expire unexercised",
+      "prompt": "If the spot price is $4, what is the total fuel purchase cost, including the premium and subtracting the option payoff?",
+      "context": "Resistance Air will buy 500 units of fuel and purchases calls covering that quantity, with a strike of $6 and an upfront premium of $0.40 per unit. The calls expire on the purchase date and settle using the same spot price the firm pays. Ignore financing costs, transaction costs, and default risk.",
+      "answer": 2200,
+      "explanation": "$2,200: the calls expire worthless, so total cost is $2,000 for fuel plus $200 in premiums.",
+      "detail": "The calls expire without a payoff because the spot price is below the strike. The total cost is \\(500(4)+500(0.40)=\\$2,200\\). Buying calls preserves the benefit of a lower spot price, less the premium paid.",
+      "misconception": "An out-of-the-money call pays zero, but its premium has still been paid.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 30",
+        "kind": "adapted",
+        "lecture": 27,
+        "chapters": [
+          23
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 23"
+      },
+      "unit": "dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    }
+  ]
+}

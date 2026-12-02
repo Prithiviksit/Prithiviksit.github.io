@@ -30,34 +30,46 @@ for (const [file, values] of [
 validateCourse(course, lessons);
 export const prepLessons = lessons.filter((l) => l.id.startsWith("exam-prep-"));
 export const lectureLessons = lessons.filter((l) => l.id.startsWith("lec"));
-assert.equal(course.units.length, 7);
-assert.equal(course.units[0].kind, "exam-prep", "Exam prep precedes lectures");
-assert.equal(course.units[0].lessons.length, 3);
-assert.match(
-  course.units[0].notice,
-  /Not every lecture question or topic will be on the exam/,
-);
-assert.equal(lectureLessons.length, 6, "Lectures 15 through 20");
+export const finalLessons = lessons.filter((l) => l.id.startsWith("final-exam-prep-"));
+const lectureNumbers = [15, 16, 17, 18, 19, 20, 23, 24, 25, 26, 27];
+assert.equal(course.units.length, 13);
+assert.equal(course.units[0].id, "final-exam-prep");
+assert.equal(course.units[1].id, "exam-prep");
+for (const unit of course.units.slice(0, 2)) {
+  assert.equal(unit.kind, "exam-prep", "Prep sections precede lectures");
+  assert.match(unit.notice, /Not every lecture question or topic will be on the exam/);
+}
+assert.equal(finalLessons.length, 7);
+assert.equal(prepLessons.length, 3);
+assert.equal(lectureLessons.length, lectureNumbers.length);
 for (const lesson of lessons) {
-  assert.equal(lesson.questions.length, 5);
+  assert.equal(lesson.questions.length, lesson.id.startsWith("final-exam-prep-") ? 6 : 5);
   assert.ok(lesson.minutes >= 3 && lesson.minutes <= 5);
 }
 for (const [i, lesson] of lectureLessons.entries()) {
+  const number = lectureNumbers[i];
   for (const q of lesson.questions) {
-    assert.ok(q.id.startsWith(`lec${15 + i}-`), q.id);
-    assert.equal(q.source.lecture, 15 + i);
-    if (i >= 4) {
+    assert.ok(q.id.startsWith(`lec${number}-`), q.id);
+    assert.equal(q.source.lecture, number);
+    if ([19, 20].includes(number)) {
       assert.deepEqual(q.source.chapters, [16]);
       assert.ok(q.source.exercise);
-      if (q.type === "numerical") assert.ok(Number.isInteger(q.answer));
     }
-    assert.ok(q.source.file.startsWith(`Lec${15 + i}_`), q.source.file);
-    assert.ok(
-      !/module/i.test(JSON.stringify(q.source)),
-      "Only Lec sources for lectures",
-    );
+    if (number >= 19 && q.type === "numerical") assert.ok(Number.isInteger(q.answer));
+    assert.ok(q.source.file.startsWith(`Lec${number}_`), q.source.file);
+    assert.ok(!/module/i.test(JSON.stringify(q.source)), "Only Lec sources for lectures");
   }
 }
+const finalAnswers = ["b","d","a","c","b","a","d","c","a","c",8.5,1,6,37.5,165,"b","d","c","a","c","b","d","a","c","b",9,20,70,25,2200,"d","a","b","c","a","d","b","a","c","d","b","c"];
+for (const [i, q] of finalLessons.flatMap(l => l.questions).entries()) {
+  assert.equal(q.id, `final-c-q${String(i + 1).padStart(2, "0")}`);
+  assert.equal(q.source.file, "Mock_Final_C_2026.tex");
+  assert.equal(q.source.section, `Question ${i + 1}`);
+  assert.ok(["multiple-choice", "numerical"].includes(q.type));
+  assert.equal(q.answer, finalAnswers[i], `${q.id}: original Mock C answer key`);
+}
+assert.equal(finalLessons.at(-1).questions.at(-1).options.length, 5, "Preserve all five Q42 choices");
+assert.equal(finalLessons.at(-1).questions[3].table.rows.length, 4, "Preserve all four Q40 projects");
 for (const [i, lesson] of prepLessons.entries()) {
   const sources = [
     "homework3_core.tex",

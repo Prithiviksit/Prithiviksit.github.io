@@ -1,6 +1,6 @@
 # Finpath — Corporate Finance Practice
 
-An installable, static, mobile-friendly Corporate Finance practice app with three exam-prep sets followed by Lectures 15–20: nine short lessons, 45 source-grounded questions, and a reusable exercise engine. It lives entirely under `/practice/` and does not change the academic website’s navigation, theme, or deployment configuration.
+An installable, static, mobile-friendly Corporate Finance practice app with seven Final Exam Prep courses from Mock Final C, three Quiz 2 prep sets, and Lectures 15–20 and 23–27: 21 short lessons, 112 source-grounded questions, and a reusable exercise engine. It lives entirely under `/practice/` and does not change the academic website’s navigation, theme, or deployment configuration.
 
 ## Preview
 
@@ -20,9 +20,13 @@ GitHub Pages can serve this directory unchanged. All application resources use r
 | -------------------------------------------- | -------------------------------------------------- |
 | ![Mobile feedback](docs/mobile-feedback.png) | ![Mobile explanation](docs/mobile-explanation.png) |
 
-## Exam prep
+## Final Exam Prep
 
-Three five-question sets appear before the lecture path. They use only multiple choice and numerical input, with five whole-number calculation answers using the same formulas as Homework 3 and Mock Quizzes 2A/2B. The three sets collectively cover the ten concept checks and five calculation formulas in those practice materials. See [the question/source map](docs/exam-prep.md).
+Seven six-question courses reproduce Mock Final C in its original order. The final-prep section appears first; all questions and choices, including the five-choice takeover question, are preserved. Students can open any set, pause, resume, or repeat it. See [the final-prep and Lectures 23–27 answer/source map](docs/final-exam-prep.md).
+
+## Quiz 2 exam prep
+
+Three earlier five-question sets follow Final Exam Prep and appear before the lecture path. They use only multiple choice and numerical input, with five whole-number calculation answers using the same formulas as Homework 3 and Mock Quizzes 2A/2B. The three sets collectively cover the ten concept checks and five calculation formulas in those practice materials. See [the question/source map](docs/exam-prep.md).
 
 The visible scope notice explains that the lecture practice covers a broader range: not every lecture question or topic will be on the exam. Exam prep is voluntary, open from the start, and saved independently using the existing progress store. Existing question IDs, prompts, and answers remain unchanged when updating reading labels.
 
@@ -38,17 +42,22 @@ Each topic has five questions selected from its `Lec` core material and associat
 | 18      | CAPM & cost of equity  | CAPM return; alpha; beta interpretation; beta drivers; project hurdle rates                                      |
 | 19      | Capital structure & leverage | MM I / homemade leverage; MM II; no-tax WACC; delevering beta; the EPS fallacy |
 | 20      | Debt, taxes & firm value | Annual tax shield; levered value; after-tax WACC; buyback announcement price; limits to debt |
+| 23 | MM applications | Repurchase shares; dividend wealth; acquisition NPV; forward P/E; LBO multiple |
+| 24 | Corporate governance | Board oversight; proxies; poison-pill dilution; executive options; takeover holdouts |
+| 25 | Financial distress & bankruptcy | Liquidity/solvency; trade-off value; reorganization; priority recovery; creditor coordination |
+| 26 | Agency problems | Risk shifting; loan pricing; owner net payoff; debt overhang; senior financing |
+| 27 | Risk management & real options | Futures; interest-rate swaps; call hedges; waiting; abandonment |
 
 See [Lectures 19–20 sources and answer map](docs/lectures-19-20.md).
 
 ## Learning behavior
 
-- Nine lessons, five questions each, targeting approximately 3–5 minutes per lesson. Timing is an estimate, not a measured student outcome.
+- 21 lessons: seven six-question final-prep sets and fourteen five-question sets, targeting approximately 3–5 minutes per lesson. Timing is an estimate, not a measured student outcome.
 - Multiple choice, true/false, matching, sequence, and numerical questions. Choices and matching definitions are shuffled once per question visit and retain their order on reload.
 - A correct first-pass answer earns 10 XP. Review answers earn 5 XP. Consecutive correct answers add 2, 4, then at most 6 bonus XP. Errors break the combo. Repeated practice can earn more XP.
-- Incorrect submissions cost one heart, reveal the answer, and enter the review queue. Lessons stay at five questions. Review is optional and separate; review sessions contain up to five questions.
+- Incorrect submissions cost one heart, reveal the answer, and enter the review queue. Lessons retain their authored length: six questions for final prep and five for other topics. Review is optional and separate; review sessions contain up to five questions.
 - Five hearts reset for each session. At zero, practice continues with no further penalty. Earned XP and completed lessons are retained.
-- Every lesson is open from the beginning. Students can skip ahead, revisit completed lessons, or switch between unfinished attempts. The upward-trending path includes dips and suggests a journey without enforcing prerequisites. Coin icons represent XP. Best scores measure accuracy on each five-question attempt; review sessions do not change lesson scores.
+- Every lesson is open from the beginning. Students can skip ahead, revisit completed lessons, or switch between unfinished attempts. The upward-trending path includes dips and suggests a journey without enforcing prerequisites. Coin icons represent XP. Best scores measure accuracy on each complete attempt; review sessions do not change lesson scores.
 - “Practiced correctly” counts distinct questions answered correctly at least once. It is an activity indicator, not a claim of permanent mastery. Full marks means a 100% best first-pass score.
 - “Why?” opens prewritten intuition, a common misconception, and only the lecture number and textbook chapter(s) under Related reading. No generated tutoring or external calls occur.
 

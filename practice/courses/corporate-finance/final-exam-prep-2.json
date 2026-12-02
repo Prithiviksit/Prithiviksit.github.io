@@ -1,0 +1,213 @@
+{
+  "id": "final-exam-prep-2",
+  "title": "Set 2 · CAPM & financing",
+  "description": "Mock Final C · Questions 7–12. Project risk, MM, tax shields, and portfolio beta.",
+  "minutes": 5,
+  "icon": "bolt",
+  "questions": [
+    {
+      "id": "final-c-q07",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q7 · Interpretation of zero beta",
+      "prompt": "Under the CAPM, which statement is correct?",
+      "context": "Yoda evaluates a risky stock with beta zero and positive return volatility.",
+      "answer": "d",
+      "explanation": "The CAPM gives \\(E[R]=r_f+0(E[R_M]-r_f)=r_f\\).",
+      "detail": "The CAPM gives \\(E[R]=r_f+0(E[R_M]-r_f)=r_f\\). Zero beta does not eliminate firm-specific volatility or guarantee a particular realized return.",
+      "misconception": "Zero beta means zero market exposure, not zero volatility or a guaranteed return.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 7",
+        "kind": "adapted",
+        "lecture": 18,
+        "chapters": [
+          13
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 13"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Its realized return must equal the risk-free rate in every year."
+        },
+        {
+          "id": "b",
+          "text": "It cannot lose money because beta is zero."
+        },
+        {
+          "id": "c",
+          "text": "Its expected return must be zero."
+        },
+        {
+          "id": "d",
+          "text": "Its expected return equals the risk-free rate, but its realized return can differ."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q08",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q8 · Project-specific discount rates",
+      "prompt": "What happens if Din Djarin discounts those cash flows at the spacecraft business's cost of equity?",
+      "context": "Mandalore Aerospace is all-equity financed and plans an all-equity-financed water-utility project with lower systematic risk than its existing spacecraft business. Assume a positive market risk premium and positive expected future project cash flows.",
+      "answer": "c",
+      "explanation": "The utility's lower systematic risk calls for a lower required return.",
+      "detail": "The utility's lower systematic risk calls for a lower required return. Applying the riskier business's discount rate reduces present value too much.",
+      "misconception": "The project’s risk determines its discount rate; its parent’s industry does not.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 8",
+        "kind": "adapted",
+        "lecture": 18,
+        "chapters": [
+          14
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 14"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "He uses too low a discount rate and overstates value."
+        },
+        {
+          "id": "b",
+          "text": "He obtains the correct value because the project has the same owner."
+        },
+        {
+          "id": "c",
+          "text": "He uses too high a discount rate and understates value."
+        },
+        {
+          "id": "d",
+          "text": "He eliminates the difference in operating risk between the businesses."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q09",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q9 · MM Proposition I and deleveraging",
+      "prompt": "In perfect capital markets without taxes or financial-distress costs, what happens to total firm value after the transaction?",
+      "context": "Cloud City Gas issues fairly priced equity and uses all proceeds to retire debt at fair value. Operations and investment policy remain unchanged.",
+      "answer": "a",
+      "explanation": "The transaction changes the division of claims on the existing operating assets.",
+      "detail": "The transaction changes the division of claims on the existing operating assets. Under MM Proposition I, this financing change does not create or destroy total value.",
+      "misconception": "Retiring debt changes the financing mix. It does not add operating assets after the cash is paid out.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 9",
+        "kind": "adapted",
+        "lecture": 19,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 16"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "It remains unchanged."
+        },
+        {
+          "id": "b",
+          "text": "It rises by the value of debt retired."
+        },
+        {
+          "id": "c",
+          "text": "It falls because equity has a higher required return than debt."
+        },
+        {
+          "id": "d",
+          "text": "It doubles because the firm has new shareholders."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q10",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q10 · Interest tax shields",
+      "prompt": "Which has the larger annual interest tax shield?",
+      "context": "Two firms pay the same amount of deductible interest and can use every deduction immediately. Naboo Motors faces a \\(30\\%\\) corporate tax rate, while Endor Timber faces a \\(20\\%\\) rate.",
+      "answer": "c",
+      "explanation": "The annual interest tax shield equals the corporate tax rate times deductible interest.",
+      "detail": "The annual interest tax shield equals the corporate tax rate times deductible interest. For equal interest payments, the higher tax rate produces greater tax savings.",
+      "misconception": "Interest is a deduction from taxable income, not a dollar-for-dollar tax credit.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 10",
+        "kind": "adapted",
+        "lecture": 20,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 16"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Endor Timber, because its after-tax borrowing cost is higher."
+        },
+        {
+          "id": "b",
+          "text": "Both have the same shield because interest payments are equal."
+        },
+        {
+          "id": "c",
+          "text": "Naboo Motors, because each dollar of interest saves more tax."
+        },
+        {
+          "id": "d",
+          "text": "Neither, because only dividends create corporate tax deductions."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q11",
+      "type": "numerical",
+      "topic": "Mock C · Q11 · Expected market return",
+      "prompt": "What expected market return is consistent with these inputs?",
+      "context": "Leia uses a risk-free rate of \\(3\\%\\) and a market risk premium of \\(5.5\\%\\).",
+      "answer": 8.5,
+      "explanation": "The expected market return is \\(3\\%+5.5\\%=8.5\\%\\).",
+      "detail": "The expected market return is \\(3\\%+5.5\\%=8.5\\%\\).",
+      "misconception": "The market risk premium is the amount above the risk-free rate, not the total market return.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 11",
+        "kind": "adapted",
+        "lecture": 18,
+        "chapters": [
+          13
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 13"
+      },
+      "unit": "%",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "final-c-q12",
+      "type": "numerical",
+      "topic": "Mock C · Q12 · Portfolio beta",
+      "prompt": "What is her portfolio's beta?",
+      "context": "Ahsoka invests \\(25\\%\\) of her portfolio's market value in a stock with beta 0.4 and \\(75\\%\\) in a stock with beta 1.2.",
+      "answer": 1,
+      "explanation": "Portfolio beta is the value-weighted average: \\(0.25(0.4)+0.75(1.2)=1\\).",
+      "detail": "Portfolio beta is the value-weighted average: \\(0.25(0.4)+0.75(1.2)=1\\).",
+      "misconception": "Use portfolio market-value weights rather than an unweighted average of the two betas.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 12",
+        "kind": "adapted",
+        "lecture": 18,
+        "chapters": [
+          13
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 13"
+      },
+      "unit": "beta",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    }
+  ]
+}
