@@ -1,0 +1,163 @@
+{
+  "id": "lec27-risk-management",
+  "title": "Risk management & real options",
+  "description": "Futures, swaps, call hedges, and the value of waiting or abandoning.",
+  "minutes": 5,
+  "icon": "bolt",
+  "questions": [
+    {
+      "id": "lec27-futures-hedge",
+      "type": "multiple-choice",
+      "topic": "Hedging a future purchase",
+      "prompt": "Which hedge offsets the risk of a higher purchase price?",
+      "context": "A company will buy copper in three months. The futures contract matches the commodity, quantity, and purchase date.",
+      "answer": "c",
+      "explanation": "Buy futures: a long position gains when the commodity price rises.",
+      "detail": "Higher copper prices raise the future physical purchase bill. A long futures position gains in that direction, offsetting the increase. Daily settlement can still create interim cash needs, even when the final price exposure is hedged.",
+      "misconception": "A physical buyer needs a long hedge, not a short one. Hedging price risk does not eliminate all liquidity risk.",
+      "source": {
+        "file": "Lec27_Risk_Management_Options_core.tex",
+        "section": "Three Contracts for Managing Price Risk",
+        "kind": "original-application",
+        "lecture": 27,
+        "chapters": [
+          23
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 23"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Sell futures, adding another position that loses when copper prices rise."
+        },
+        {
+          "id": "b",
+          "text": "Buy puts, which gain only when the copper price rises."
+        },
+        {
+          "id": "c",
+          "text": "Buy futures, so contract gains offset a higher physical purchase cost."
+        },
+        {
+          "id": "d",
+          "text": "Do nothing, because a future purchase has no price exposure."
+        }
+      ]
+    },
+    {
+      "id": "lec27-swap-rate",
+      "type": "numerical",
+      "topic": "Fixing a floating borrowing cost",
+      "prompt": "What is the net annual borrowing rate after the swap?",
+      "context": "A loan charges a floating reference rate plus 2%. On the same notional and payment dates, a swap receives that exact floating reference rate plus 2% and pays a fixed 7%. Ignore default, fees, and basis differences. Enter a percentage.",
+      "answer": 7,
+      "explanation": "7%: the floating loan payment is offset by the swap’s matching floating receipt.",
+      "detail": "Net rate is \\((\\text{reference}+2\\%)+7\\%-(\\text{reference}+2\\%)=7\\%\\). The fixed swap payment remains after the matching floating cash flows cancel.",
+      "misconception": "Subtract the floating receipt. Adding both sides of the swap would double-count the exposure.",
+      "source": {
+        "file": "Lec27_Risk_Management_Options_core.tex",
+        "section": "Three Contracts for Managing Price Risk",
+        "kind": "original-application",
+        "lecture": 27,
+        "chapters": [
+          23
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 23"
+      },
+      "unit": "%",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec27-call-hedge-cost",
+      "type": "numerical",
+      "topic": "Capping an input cost",
+      "prompt": "What is the all-in cost per barrel, including the option premium?",
+      "context": "A firm will buy oil and buys a matching call with strike $70 and premium $4 per barrel. At expiration the same oil costs $90 per barrel. Subtract the call payoff from the physical purchase cost and include the premium; ignore financing and transaction costs.",
+      "answer": 74,
+      "explanation": "$74: $90 for oil plus the $4 premium minus the $20 call payoff.",
+      "detail": "The call payoff is \\(\\max(90-70,0)=20\\). Total cost is \\(90+4-20=74\\) dollars per barrel. When spot is above the strike, the all-in cost is capped at strike plus premium.",
+      "misconception": "The strike alone is not the all-in cost. Include the premium and avoid confusing option payoff with net profit.",
+      "source": {
+        "file": "Lec27_Risk_Management_Options_core.tex",
+        "section": "An Oil Hedge: Lock the Price or Cap It?",
+        "kind": "original-application",
+        "lecture": 27,
+        "chapters": [
+          23,
+          24
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 23, 24",
+        "exercise": "Exercise_Lec27.tex · Question 1"
+      },
+      "unit": "dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec27-delay-option",
+      "type": "numerical",
+      "topic": "The value of waiting",
+      "prompt": "What is the value today of the opportunity to wait, in millions of dollars?",
+      "context": "Investing immediately has NPV −$2 million. Waiting one year permits investment only in a favorable state: its net payoff at that date is $11 million with probability 50% and zero otherwise. Assume 10% is the appropriate discount rate and there is no cost to retain the opportunity.",
+      "answer": 5,
+      "explanation": "$5 million: the expected $5.5 million payoff one year from now discounted at 10%.",
+      "detail": "Waiting is worth \\([0.5(11)+0.5(0)]/1.10=5\\) million today. Compared with committing immediately at NPV −$2 million, this flexibility improves value by $7 million. The question asks for the opportunity’s value, not that difference.",
+      "misconception": "Discount the future payoff and distinguish the value of waiting from its improvement over immediate investment.",
+      "source": {
+        "file": "Lec27_Risk_Management_Options_core.tex",
+        "section": "Real Options Let Managers Adapt",
+        "kind": "original-application",
+        "lecture": 27,
+        "chapters": [
+          24
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 24",
+        "exercise": "Exercise_Lec27.tex · Question 2"
+      },
+      "unit": "million dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec27-abandon-option",
+      "type": "multiple-choice",
+      "topic": "Choosing whether to exit",
+      "prompt": "What should the manager do in the low-demand state?",
+      "context": "At the decision date, a plant’s continuation value is $3 million in low demand and $12 million in high demand. It can be sold for $5 million net of all exit costs in either state. The right to sell is optional and already available.",
+      "answer": "a",
+      "explanation": "Sell for $5 million, preserving $2 million more than continuing in that state.",
+      "detail": "In low demand, choose \\(\\max(3,5)=5\\) million. In high demand, continue for $12 million rather than sell for $5 million. The option to abandon lets management adapt, and should be added to a static NPV only if those choices were excluded.",
+      "misconception": "Having an abandonment option does not require using it in every state or adding its value twice.",
+      "source": {
+        "file": "Lec27_Risk_Management_Options_core.tex",
+        "section": "Real Options Let Managers Adapt",
+        "kind": "original-application",
+        "lecture": 27,
+        "chapters": [
+          24
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 24",
+        "exercise": "Exercise_Lec27.tex · Question 3"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Sell for $5 million, which exceeds the $3 million continuation value."
+        },
+        {
+          "id": "b",
+          "text": "Continue, because the initial investment can never be reversed."
+        },
+        {
+          "id": "c",
+          "text": "Sell in both states, because holding the option obliges the firm to exercise."
+        },
+        {
+          "id": "d",
+          "text": "Continue, because salvage value must be added to continuation value."
+        }
+      ]
+    }
+  ]
+}

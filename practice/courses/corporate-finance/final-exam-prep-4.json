@@ -1,0 +1,244 @@
+{
+  "id": "final-exam-prep-4",
+  "title": "Set 4 · Governance & distress",
+  "description": "Mock Final C · Questions 19–24. Voting, financial distress, debt overhang, and hedging.",
+  "minutes": 5,
+  "icon": "radar",
+  "questions": [
+    {
+      "id": "final-c-q19",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q19 · Annual versus staggered board elections",
+      "prompt": "What does this change allow?",
+      "context": "Coruscant Droids changes from electing one-third of its directors each year to electing every director annually. Assume a shareholder coalition has enough votes to elect its nominees, and no other rule blocks their election.",
+      "answer": "a",
+      "explanation": "Annual elections put all board seats to a vote at the same time.",
+      "detail": "Annual elections put all board seats to a vote at the same time. This removes the delay associated with staggered terms without guaranteeing an acquisition or transferring share ownership.",
+      "misconception": "Voting control and ownership are distinct; annual elections do not guarantee a takeover.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 19",
+        "kind": "adapted",
+        "lecture": 24,
+        "chapters": [
+          8
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 8"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "The coalition can replace the entire board in one annual election."
+        },
+        {
+          "id": "b",
+          "text": "The coalition automatically acquires ownership of every share."
+        },
+        {
+          "id": "c",
+          "text": "Incumbent directors can no longer be removed under any circumstances."
+        },
+        {
+          "id": "d",
+          "text": "A hostile bid must now succeed regardless of the price offered."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q20",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q20 · Liquidity versus solvency",
+      "prompt": "Ignoring fees and any effect on operations, which statement is correct immediately afterward?",
+      "context": "Jabba Freight's assets are worth $90 million, while its debt obligations total $130 million. A new lender advances $10 million in cash in exchange for a new $10 million debt obligation.",
+      "answer": "c",
+      "explanation": "Assets rise to $100 million and debt obligations rise to $140 million.",
+      "detail": "Assets rise to $100 million and debt obligations rise to $140 million. The loan supplies cash but leaves the $40 million value shortfall unchanged.",
+      "misconception": "Borrowed cash adds an asset and an equal obligation, leaving the value shortfall unchanged.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 20",
+        "kind": "adapted",
+        "lecture": 25,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 16"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "The loan eliminates the firm's insolvency because cash rises."
+        },
+        {
+          "id": "b",
+          "text": "The firm's asset value stays at $90 million even though it receives cash."
+        },
+        {
+          "id": "c",
+          "text": "Cash availability improves, but assets still fall short of debt obligations by $40 million."
+        },
+        {
+          "id": "d",
+          "text": "The loan reduces total debt obligations by $10 million."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q21",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q21 · Marginal trade-off in leverage",
+      "prompt": "What does trade-off theory imply about this particular increase in debt?",
+      "context": "An additional borrowing plan at Kessel Mining would add $8 million to the present value of interest tax shields and $11 million to expected financial-distress costs. Assume no other effects.",
+      "answer": "b",
+      "explanation": "The incremental value is \\(8-11=-\\$3\\) million.",
+      "detail": "The incremental value is \\(8-11=-\\$3\\) million. This debt increase destroys value, but that does not establish that every positive debt level is undesirable.",
+      "misconception": "The marginal cost of this debt increase can exceed its benefit even if some borrowing is valuable.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 21",
+        "kind": "adapted",
+        "lecture": 25,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 16"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "It adds $19 million because both effects increase with debt."
+        },
+        {
+          "id": "b",
+          "text": "It reduces firm value by $3 million."
+        },
+        {
+          "id": "c",
+          "text": "It adds $8 million because expected distress costs do not affect value."
+        },
+        {
+          "id": "d",
+          "text": "It proves that the firm should never use any debt."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q22",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q22 · Choosing liquidation versus reorganization",
+      "prompt": "Which alternative preserves more total value for its investors?",
+      "context": "Kessel Mining could yield $75 million by continuing operations after restructuring, or $95 million by selling its assets to other operators. Both amounts are present values net of all relevant costs.",
+      "answer": "d",
+      "explanation": "Selling the assets preserves $20 million more value than continuing this firm's operations.",
+      "detail": "Selling the assets preserves $20 million more value than continuing this firm's operations. The preferred alternative depends on net values, not on a universal preference for reorganization.",
+      "misconception": "Keeping the company open is not always the value-maximizing choice. Compare both alternatives net of costs.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 22",
+        "kind": "adapted",
+        "lecture": 25,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 16"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Restructuring, because keeping the same company alive always maximizes value."
+        },
+        {
+          "id": "b",
+          "text": "Neither; the face value of debt determines asset value."
+        },
+        {
+          "id": "c",
+          "text": "Both, because bankruptcy procedures cannot affect value."
+        },
+        {
+          "id": "d",
+          "text": "Selling the assets, because the net liquidation value is higher."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q23",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q23 · Debt overhang and debt reduction",
+      "prompt": "Which change could reduce this debt-overhang problem?",
+      "context": "At heavily indebted Imperial Logistics, shareholders reject a positive-NPV project because they must fund it while existing creditors capture most of its benefit.",
+      "answer": "a",
+      "explanation": "Reducing existing debt can improve shareholders' incentive to fund a valuable project by increasing the benefit they retain.",
+      "detail": "Reducing existing debt can improve shareholders' incentive to fund a valuable project by increasing the benefit they retain. Whether creditors agree depends on the resulting recovery; the change is not automatically feasible or beneficial to every claimant.",
+      "misconception": "A valuable project can be unattractive to shareholders when existing debt captures much of its benefit.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 23",
+        "kind": "adapted",
+        "lecture": 26,
+        "chapters": [
+          24,
+          25
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 24, 25"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "A negotiated reduction in existing debt that lets shareholders retain more of the project's payoff."
+        },
+        {
+          "id": "b",
+          "text": "An increase in the existing debt's face value, with every other term unchanged."
+        },
+        {
+          "id": "c",
+          "text": "A rule that gives shareholders none of the project's additional payoff."
+        },
+        {
+          "id": "d",
+          "text": "Renaming the project without changing any cash flows or claims."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q24",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q24 · Direction of a futures hedge",
+      "prompt": "Which futures position provides the appropriate price hedge?",
+      "context": "Poe's Resistance Air will buy fuel in three months and wants protection against a rise in fuel prices. Assume the futures contract matches the fuel and purchase date.",
+      "answer": "c",
+      "explanation": "A buyer is hurt by higher input prices, while a long futures position gains as the futures price rises.",
+      "detail": "A buyer is hurt by higher input prices, while a long futures position gains as the futures price rises. The offset reduces price exposure, although a futures hedge can still create interim cash needs.",
+      "misconception": "A future fuel buyer needs gains when prices rise. A short futures position would add exposure in that direction.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 24",
+        "kind": "adapted",
+        "lecture": 27,
+        "chapters": [
+          23
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 23"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Sell futures, because the company is a buyer of physical fuel."
+        },
+        {
+          "id": "b",
+          "text": "Either position, because every futures contract gains when fuel prices rise."
+        },
+        {
+          "id": "c",
+          "text": "Buy futures, so gains on the contract can offset a higher physical purchase cost."
+        },
+        {
+          "id": "d",
+          "text": "Hold no futures, because a future purchase has no exposure to price changes."
+        }
+      ]
+    }
+  ]
+}

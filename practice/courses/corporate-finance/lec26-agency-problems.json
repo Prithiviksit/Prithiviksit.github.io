@@ -1,0 +1,167 @@
+{
+  "id": "lec26-agency-problems",
+  "title": "Agency problems",
+  "description": "Risk shifting, loan pricing, debt overhang, and financing incentives.",
+  "minutes": 5,
+  "icon": "layers",
+  "questions": [
+    {
+      "id": "lec26-risk-shifting",
+      "type": "multiple-choice",
+      "topic": "Shareholders versus firm value",
+      "prompt": "Which project do shareholders prefer after the debt is in place?",
+      "context": "A project costs $120. Safe pays $130 for certain; Risky pays $200 or $20 with equal probability. The project is the firm’s only asset. Debt promises $100. Assume limited liability, no bankruptcy costs, risk-neutral investors, and a zero discount rate.",
+      "answer": "a",
+      "explanation": "Risky: expected equity is $50, versus $30 under Safe, despite lower total value.",
+      "detail": "Safe pays equity \\(130-100=30\\). Risky pays \\(200-100=100\\) or zero, giving \\(0.5(100)=50\\). Total expected payoff falls from 130 to \\(0.5(200+20)=110\\), so Safe has NPV +$10 and Risky has NPV −$10.",
+      "misconception": "Equity receives the residual, not the entire firm payoff. Limited liability shifts part of the gamble’s downside to creditors.",
+      "source": {
+        "file": "Lec26_Agency_Problems_core.tex",
+        "section": "Debt Can Make Equity Choose a Bad Project",
+        "kind": "original-application",
+        "lecture": 26,
+        "chapters": [
+          24,
+          25
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 24, 25",
+        "exercise": "Exercise_Lec26.tex · Questions 1–2"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Risky, because expected equity is $50 rather than $30."
+        },
+        {
+          "id": "b",
+          "text": "Safe, because shareholders always maximize total project NPV."
+        },
+        {
+          "id": "c",
+          "text": "Risky, because its total expected payoff exceeds Safe’s."
+        },
+        {
+          "id": "d",
+          "text": "They are indifferent because the projects cost the same."
+        }
+      ]
+    },
+    {
+      "id": "lec26-fair-loan",
+      "type": "numerical",
+      "topic": "Lenders anticipate the gamble",
+      "prompt": "How much will competitive lenders advance for this $100 promise?",
+      "context": "A project costs $120. Safe pays $130 for certain; Risky pays $200 or $20 with equal probability. The project is the firm’s only asset. Debt promises $100. Assume limited liability, no bankruptcy costs, risk-neutral investors, and a zero discount rate. Lenders know before advancing money that shareholders will choose Risky.",
+      "answer": 60,
+      "explanation": "$60: creditors receive $100 in the good state and $20 in the bad state.",
+      "detail": "Debt payoff is \\(\\min(\\text{asset payoff},100)\\). With equal state probabilities and zero discounting, loan value is \\(0.5(100)+0.5(20)=60\\). The promised face value is not the amount the firm can raise.",
+      "misconception": "Anticipated default lowers the loan price. Do not assume a promise of $100 raises $100 today.",
+      "source": {
+        "file": "Lec26_Agency_Problems_core.tex",
+        "section": "Lenders Price the Incentive to Gamble",
+        "kind": "original-application",
+        "lecture": 26,
+        "chapters": [
+          24,
+          25
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 24, 25",
+        "exercise": "Exercise_Lec26.tex · Question 3"
+      },
+      "unit": "dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec26-owner-net",
+      "type": "numerical",
+      "topic": "Who bears anticipated agency costs?",
+      "prompt": "What is the owner’s expected net payoff after funding the investment?",
+      "context": "A project costs $120. Safe pays $130 for certain; Risky pays $200 or $20 with equal probability. The project is the firm’s only asset. Debt promises $100. Assume limited liability, no bankruptcy costs, risk-neutral investors, and a zero discount rate. Lenders anticipate Risky and advance $60. The owner contributes the remaining investment cost.",
+      "answer": -10,
+      "explanation": "−$10: expected equity of $50 minus the owner’s $60 contribution.",
+      "detail": "The owner supplies \\(120-60=60\\). Expected equity from Risky is \\(0.5(200-100)=50\\). Net payoff is \\(50-60=-10\\). Fair loan pricing makes the owner bear the expected loss up front, but after financing the owner still prefers Risky’s $50 to Safe’s $30.",
+      "misconception": "Subtract the owner’s actual contribution. Fair debt pricing does not remove the incentive to switch projects after borrowing.",
+      "source": {
+        "file": "Lec26_Agency_Problems_core.tex",
+        "section": "Lenders Price the Incentive to Gamble",
+        "kind": "original-application",
+        "lecture": 26,
+        "chapters": [
+          24,
+          25
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 24, 25",
+        "exercise": "Exercise_Lec26.tex · Question 3"
+      },
+      "unit": "dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec26-debt-overhang",
+      "type": "numerical",
+      "topic": "A good project equity may reject",
+      "prompt": "What is existing shareholders’ net gain if they fund the project?",
+      "context": "Existing assets pay $140 or $40 next year with equal probability. Debt of $100 is due then. Shareholders must pay $30 today for a project adding $40 in each state. Assume limited liability, risk-neutral valuation, zero discounting, and no bankruptcy costs or changes in debt terms.",
+      "answer": -10,
+      "explanation": "−$10: equity gains $20 in expected payoff but contributes $30.",
+      "detail": "Without investment, expected equity is \\(0.5(140-100)=20\\). With investment, assets pay 180 or 80, so expected equity is \\(0.5(180-100)=40\\). Shareholders’ net gain is \\(40-20-30=-10\\), despite total project NPV \\(40-30=10\\). Existing debt gains $20.",
+      "misconception": "Positive total NPV does not ensure a gain for the shareholders who fund the project; existing creditors can capture part of its payoff.",
+      "source": {
+        "file": "Lec26_Agency_Problems_core.tex",
+        "section": "Debt Overhang Can Block a Good Investment",
+        "kind": "original-application",
+        "lecture": 26,
+        "chapters": [
+          24,
+          25
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 24, 25"
+      },
+      "unit": "dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec26-senior-financing",
+      "type": "multiple-choice",
+      "topic": "Restoring investment incentives",
+      "prompt": "If existing contracts permit this priority, will shareholders prefer to invest?",
+      "context": "Without investment, assets pay $140 or $40 with equal probability and old debt promises $100. A project costs $30 and adds $40 in each state. A new senior loan supplies the $30 and is repaid $30 before old debt. Assume limited liability, zero discounting, risk-neutrality, and no bankruptcy costs.",
+      "answer": "b",
+      "explanation": "Yes: equity’s expected payoff rises from $20 to $25 without a shareholder cash contribution.",
+      "detail": "The senior loan is covered in both states: asset payoffs after investment are 180 and 80. Equity then receives \\(180-30-100=50\\) or zero, so its expected payoff is $25. Without investment it expects $20. New lenders receive $30 in either state and break even.",
+      "misconception": "Priority changes are not automatically permitted. The stated contract permission matters when financing ahead of existing debt.",
+      "source": {
+        "file": "Lec26_Agency_Problems_core.tex",
+        "section": "Financing Terms Can Restore Investment",
+        "kind": "original-application",
+        "lecture": 26,
+        "chapters": [
+          24,
+          25
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 24, 25"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "No, because every positive-NPV project necessarily hurts equity."
+        },
+        {
+          "id": "b",
+          "text": "Yes, because expected equity rises from $20 to $25 with no new equity contribution."
+        },
+        {
+          "id": "c",
+          "text": "No, because the new loan cannot be repaid in the low state."
+        },
+        {
+          "id": "d",
+          "text": "Yes, because new lenders give the firm $30 without receiving any claim."
+        }
+      ]
+    }
+  ]
+}

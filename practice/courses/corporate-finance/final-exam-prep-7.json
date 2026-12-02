@@ -1,0 +1,289 @@
+{
+  "id": "final-exam-prep-7",
+  "title": "Set 7 · Ownership & incentives",
+  "description": "Mock Final C · Questions 37–42. Shareholder wealth, project choice, proxies, and takeover defenses.",
+  "minutes": 5,
+  "icon": "layers",
+  "questions": [
+    {
+      "id": "final-c-q37",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q37 · Original equity value after new equity finances investment",
+      "prompt": "What is the value of the original shareholders' stake immediately after financing and investment?",
+      "context": "Before a new investment opportunity becomes known, all-equity-financed Naboo Robotics is worth $200 million. It then raises $50 million of new equity at a fair price that incorporates the opportunity and invests the proceeds in a project worth $65 million. Assume no taxes, transaction costs, or other changes in asset value.",
+      "answer": "b",
+      "explanation": "$215 million: combined assets of $265 million less the $50 million stake of new investors.",
+      "detail": "The combined assets are worth \\(200+65=\\$265\\) million. Fairly priced new shareholders receive a stake worth their $50 million contribution, leaving \\(265-50=\\$215\\) million for the original shareholders. Their gain is the project's \\(65-50=\\$15\\) million NPV.",
+      "misconception": "New investors receive fair value for their contribution; the project’s NPV belongs to the original investors.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 37",
+        "kind": "adapted",
+        "lecture": 23,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 16"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "$200 million."
+        },
+        {
+          "id": "b",
+          "text": "$215 million."
+        },
+        {
+          "id": "c",
+          "text": "$250 million."
+        },
+        {
+          "id": "d",
+          "text": "$265 million."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q38",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q38 · Special dividend versus repurchase and total shareholder wealth",
+      "prompt": "What is the value of his share plus any cash he receives immediately after each alternative?",
+      "context": "All-equity-financed Cloud City Gas has equity worth $1,000 million and 50 million shares. It borrows $200 million at fair value and either pays all proceeds as a special dividend or repurchases shares at the pre-transaction fair price. Assume perfect capital markets without taxes or financial-distress costs and unchanged operations. Lando owns one share and does not sell it in the repurchase.",
+      "answer": "a",
+      "explanation": "$20 either way: $16 in stock plus a $4 dividend, or a $20 share after the repurchase.",
+      "detail": "Initially, each share is worth \\(1,000/50=\\$20\\). With a dividend, equity falls to $800 million, giving a $16 share price plus a $4 cash dividend. With a repurchase, 10 million shares are retired, so the remaining 40 million shares are worth \\(800/40=\\$20\\) each. The financing and payout choices do not change Lando's total wealth under these assumptions.",
+      "misconception": "Count the cash dividend as well as the remaining share price when comparing total wealth.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 38",
+        "kind": "adapted",
+        "lecture": 23,
+        "chapters": [
+          16,
+          17
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 16, 17"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "$20 under either alternative."
+        },
+        {
+          "id": "b",
+          "text": "$16 with the dividend and $20 with the repurchase."
+        },
+        {
+          "id": "c",
+          "text": "$24 with the dividend and $20 with the repurchase."
+        },
+        {
+          "id": "d",
+          "text": "$20 with the dividend and $25 with the repurchase."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q39",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q39 · Going-concern value versus old equity recovery",
+      "prompt": "Which statement is correct?",
+      "context": "Imperial Transit can continue operating after a restructuring with a total going-concern value of $140 million, net of all restructuring costs. It owes creditors $180 million, with no other claims. Assume strict priority, no new shareholder contribution, and no voluntary transfer of value from creditors to old shareholders.",
+      "answer": "c",
+      "explanation": "The $140 million of value is insufficient to cover the $180 million creditor claim.",
+      "detail": "The $140 million of value is insufficient to cover the $180 million creditor claim. Strict priority leaves no residual for old shareholders, even though continuing operations have substantial value.",
+      "misconception": "Business survival and recovery for old equity are different outcomes.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 39",
+        "kind": "adapted",
+        "lecture": 25,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 16"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Continued operations guarantee a positive recovery for old shareholders."
+        },
+        {
+          "id": "b",
+          "text": "Creditors must receive $180 million because the company remains open."
+        },
+        {
+          "id": "c",
+          "text": "The business can survive while old shareholders receive nothing."
+        },
+        {
+          "id": "d",
+          "text": "A zero recovery for old shareholders means all operating assets are worthless."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q40",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q40 · Project choice and the allocation of payoffs",
+      "prompt": "Which project would shareholders choose, and what would creditors' expected payoff be under that choice?",
+      "context": "Imperial Ventures has $100 to invest and existing debt of $100 due next year. Each project costs the full $100 and produces the firm's only payoff next year. Assume limited liability, no bankruptcy costs, risk-neutral investors, and a zero discount rate.",
+      "answer": "d",
+      "explanation": "Shareholders choose Project C, with expected equity of $105. Creditors then expect $44.",
+      "detail": "Expected equity payoffs are \\(0.9(80)+0.1(20)=\\$74\\) for A, \\(0.6(160)=\\$96\\) for B, \\(0.3(350)=\\$105\\) for C, and \\(0.1(900)=\\$90\\) for D. Shareholders choose C, where creditors expect \\(0.3(100)+0.7(20)=\\$44\\). Project A instead maximizes total expected payoff: $174, compared with $172, $149, and $100 for B, C, and D.",
+      "misconception": "Shareholders maximize expected residual equity, which need not maximize total project value.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 40",
+        "kind": "adapted",
+        "lecture": 26,
+        "chapters": [
+          24,
+          25
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 24, 25"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Project A; creditors expect $100."
+        },
+        {
+          "id": "b",
+          "text": "Project B; creditors expect $76."
+        },
+        {
+          "id": "c",
+          "text": "Project D; creditors expect $10."
+        },
+        {
+          "id": "d",
+          "text": "Project C; creditors expect $44."
+        }
+      ],
+      "table": {
+        "headers": [
+          "ID",
+          "Project",
+          "Success prob.",
+          "Success payoff",
+          "Failure payoff"
+        ],
+        "rows": [
+          [
+            "A",
+            "Moisture Farm",
+            "90%",
+            "$180",
+            "$120"
+          ],
+          [
+            "B",
+            "Droid Factory",
+            "60%",
+            "$260",
+            "$40"
+          ],
+          [
+            "C",
+            "Hyperdrive Lab",
+            "30%",
+            "$450",
+            "$20"
+          ],
+          [
+            "D",
+            "Beskar Mine",
+            "10%",
+            "$1,000",
+            "$0"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "final-c-q41",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q41 · Proxy voting versus acquisition financing",
+      "prompt": "Which statement is correct?",
+      "context": "Leia owns \\(6\\%\\) of Imperial Logistics' voting shares and obtains proxies for another \\(46\\%\\) to support her board nominees. Assume one vote per share, every share votes, all directors are up for election, and a majority suffices to elect her entire slate. She has no agreement to buy any additional shares.",
+      "answer": "b",
+      "explanation": "Leia controls 52% of votes through her stake and proxies, while still owning 6% of shares.",
+      "detail": "The proxies authorize Leia to cast specified votes but do not transfer ownership. Her \\(6\\%+46\\%=52\\%\\) voting support is sufficient under the stated rules; no acquisition financing or leveraged buyout has occurred.",
+      "misconception": "A proxy grants voting authority without transferring the shareholder’s economic ownership.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 41",
+        "kind": "adapted",
+        "lecture": 24,
+        "chapters": [
+          8,
+          26
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 8, 26"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Leia has completed a leveraged buyout and now owns \\(52\\%\\) of the company."
+        },
+        {
+          "id": "b",
+          "text": "Leia can elect her slate with \\(52\\%\\) of the votes while still owning only \\(6\\%\\) of the shares."
+        },
+        {
+          "id": "c",
+          "text": "Leia cannot influence the board unless she personally buys a majority stake."
+        },
+        {
+          "id": "d",
+          "text": "Receiving proxies cancels the other shareholders' economic rights."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q42",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q42 · Poison pill versus other takeover terms",
+      "prompt": "What is this defense called?",
+      "context": "Vader plans a hostile takeover of Rebel Communications. The target adopts a plan that, if Vader's ownership crosses a specified threshold, lets other shareholders buy additional shares at a large discount while excluding Vader. The resulting dilution makes the takeover more expensive.",
+      "answer": "c",
+      "explanation": "A poison pill uses shareholder rights that can dilute a hostile bidder and raise the cost of acquiring control.",
+      "detail": "A poison pill uses shareholder rights that can dilute a hostile bidder and raise the cost of acquiring control. Greenmail instead pays a threatening shareholder to sell its stake and leave; a white knight is a friendly buyer, and a golden parachute compensates an executive after a qualifying departure. Acquiring a toehold means buying an initial stake before pursuing a takeover.",
+      "misconception": "A poison pill dilutes the bidder. Greenmail, a friendly buyer, executive exit pay, and a toehold are different mechanisms.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 42",
+        "kind": "adapted",
+        "lecture": 24,
+        "chapters": [
+          26
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 26"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Greenmail."
+        },
+        {
+          "id": "b",
+          "text": "A white knight."
+        },
+        {
+          "id": "c",
+          "text": "A poison pill."
+        },
+        {
+          "id": "d",
+          "text": "A golden parachute."
+        },
+        {
+          "id": "e",
+          "text": "Acquiring a toehold."
+        }
+      ]
+    }
+  ]
+}

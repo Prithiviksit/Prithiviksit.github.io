@@ -1,0 +1,176 @@
+{
+  "id": "lec25-financial-distress",
+  "title": "Financial distress & bankruptcy",
+  "description": "Liquidity, distress costs, reorganization, priority, and creditor coordination.",
+  "minutes": 5,
+  "icon": "book",
+  "questions": [
+    {
+      "id": "lec25-liquidity-solvency",
+      "type": "multiple-choice",
+      "topic": "Cash is not solvency",
+      "prompt": "What does the new loan change immediately?",
+      "context": "Assets are worth $120 million and debt obligations total $160 million. The firm receives $20 million cash in exchange for a new $20 million debt obligation. Ignore fees and any operating effect.",
+      "answer": "d",
+      "explanation": "Cash rises, but the $40 million shortfall between assets and debt remains.",
+      "detail": "Assets become \\(120+20=140\\) million and debt becomes \\(160+20=180\\) million. The loan provides liquidity but leaves \\(180-140=40\\) million of insolvency. Solving a timing problem is different from restoring asset value.",
+      "misconception": "Count the new obligation alongside the borrowed cash. A loan does not automatically repair a negative asset-value shortfall.",
+      "source": {
+        "file": "Lec25_Bankruptcy_Mechanics_core.tex",
+        "section": "Distress Can Destroy a Viable Business",
+        "kind": "original-application",
+        "lecture": 25,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 16"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "The firm becomes solvent because it has more cash."
+        },
+        {
+          "id": "b",
+          "text": "Debt obligations fall to $140 million."
+        },
+        {
+          "id": "c",
+          "text": "Asset value stays at $120 million."
+        },
+        {
+          "id": "d",
+          "text": "Cash availability improves, while the $40 million value shortfall remains."
+        }
+      ]
+    },
+    {
+      "id": "lec25-tradeoff-value",
+      "type": "numerical",
+      "topic": "Tax shields minus distress costs",
+      "prompt": "What is the levered firm value, in millions of dollars?",
+      "context": "Unlevered operating value is $200 million. A financing plan adds $30 million in present value of tax shields and $10 million in expected distress costs. There are no other effects.",
+      "answer": 220,
+      "explanation": "$220 million: $200 million plus $30 million of tax shields less $10 million of distress costs.",
+      "detail": "Trade-off valuation gives \\(V_L=V_U+PV(\\text{tax shields})-PV(\\text{distress costs})=200+30-10=220\\) million. Distress destroys value when it causes real costs; a mere transfer between creditors and shareholders is different.",
+      "misconception": "Use the expected present value of distress costs, not all promised debt payments. Both benefits and costs matter.",
+      "source": {
+        "file": "Lec25_Bankruptcy_Mechanics_core.tex",
+        "section": "Debt Trades Tax Shields Against Distress Costs",
+        "kind": "original-application",
+        "lecture": 25,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 16"
+      },
+      "unit": "million dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec25-reorganization-value",
+      "type": "multiple-choice",
+      "topic": "Preserving operating value",
+      "prompt": "Which choice preserves more total value?",
+      "context": "Continuing a business after restructuring has present value $260 million. Selling its assets yields $200 million. Both values are net of all costs. Debt claims exceed $260 million; assume strict priority and no new shareholder contribution.",
+      "answer": "b",
+      "explanation": "Reorganization preserves $60 million more value, even though old equity can receive nothing.",
+      "detail": "Compare total net values: \\(260-200=60\\) million favors continuation. That determines how much value can be preserved, not how much old shareholders get. If debt absorbs all value under strict priority, old equity has no residual.",
+      "misconception": "A surviving business need not preserve the old shareholders’ stake.",
+      "source": {
+        "file": "Lec25_Bankruptcy_Mechanics_core.tex",
+        "section": "Choose the Path That Preserves More Value",
+        "kind": "original-application",
+        "lecture": 25,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 16",
+        "exercise": "Exercise_Lec25.tex · Question 3(a)"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Liquidation, because debt exceeds going-concern value."
+        },
+        {
+          "id": "b",
+          "text": "Reorganization, which preserves $60 million more total value."
+        },
+        {
+          "id": "c",
+          "text": "Either choice, because both leave old equity with nothing."
+        },
+        {
+          "id": "d",
+          "text": "Reorganization, because it guarantees that old equity is paid in full."
+        }
+      ]
+    },
+    {
+      "id": "lec25-creditor-recovery",
+      "type": "numerical",
+      "topic": "The priority waterfall",
+      "prompt": "What percentage of the general unsecured debt is recovered?",
+      "context": "There are $50 million of net liquidation proceeds after all costs. Secured creditors have a $20 million claim fully covered by collateral. General unsecured debt is $40 million; subordinated debt is $10 million. Assume strict priority, no other claims, and the secured claim is paid first.",
+      "answer": 75,
+      "explanation": "75%: general unsecured creditors receive the remaining $30 million on a $40 million claim.",
+      "detail": "After secured creditors receive \\(20\\) million, \\(50-20=30\\) million remains. General unsecured recovery is \\(30/40=75\\%\\). No value reaches subordinated debt or common equity under the assumed priority rule.",
+      "misconception": "Priority allocates value sequentially. Do not distribute the $50 million proportionally across all debt classes.",
+      "source": {
+        "file": "Lec25_Bankruptcy_Mechanics_core.tex",
+        "section": "Priority Determines Who Receives the Value",
+        "kind": "original-application",
+        "lecture": 25,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 16",
+        "exercise": "Exercise_Lec25.tex · Question 1"
+      },
+      "unit": "%",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec25-creditor-coordination",
+      "type": "multiple-choice",
+      "topic": "Coordinating a restructuring",
+      "prompt": "What is the economic purpose of pausing separate creditor collection actions?",
+      "context": "Use the lecture’s description of the automatic stay during a restructuring. The operating business may be worth more as a whole than as separately seized pieces.",
+      "answer": "c",
+      "explanation": "It helps preserve operating value while creditors negotiate how to divide it.",
+      "detail": "A race to seize assets can dismantle a viable business before creditors agree on a plan. Coordinating their actions can protect going-concern value. It does not by itself cancel debt or guarantee that continuation is the best choice.",
+      "misconception": "Protecting operations during negotiations is different from paying every creditor in full or preserving old equity.",
+      "source": {
+        "file": "Lec25_Bankruptcy_Mechanics_core.tex",
+        "section": "Restructuring Needs Coordination and Cash",
+        "kind": "original-application",
+        "lecture": 25,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 16"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "It immediately cancels every debt claim."
+        },
+        {
+          "id": "b",
+          "text": "It guarantees positive recovery for common equity."
+        },
+        {
+          "id": "c",
+          "text": "It prevents an uncoordinated asset seizure race from destroying operating value."
+        },
+        {
+          "id": "d",
+          "text": "It makes liquidation less valuable in every possible case."
+        }
+      ]
+    }
+  ]
+}

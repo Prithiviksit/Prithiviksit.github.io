@@ -1,0 +1,152 @@
+{
+  "id": "lec23-mm-applications",
+  "title": "MM applications",
+  "description": "Buybacks, dividends, acquisitions, valuation multiples, and LBOs.",
+  "minutes": 5,
+  "icon": "layers",
+  "questions": [
+    {
+      "id": "lec23-shares-retired",
+      "type": "numerical",
+      "topic": "Debt-funded repurchases",
+      "prompt": "How many million shares are repurchased?",
+      "context": "An all-equity firm is worth $600 million with 30 million shares. It borrows $120 million at fair value and uses the proceeds to repurchase shares at the pre-transaction fair price. Assume perfect markets, no taxes or distress costs, and unchanged operations.",
+      "answer": 6,
+      "explanation": "6 million shares: the initial price is $20, so $120 million buys 6 million shares.",
+      "detail": "The share price is \\(600/30=20\\) dollars. Shares retired equal \\(120/20=6\\) million. After payout, equity is worth \\(600-120=480\\) million across 24 million shares, leaving the price at $20.",
+      "misconception": "Borrowing is not free value. Account for both the remaining equity value and the reduced share count.",
+      "source": {
+        "file": "Lec23_MM_Applications_core.tex",
+        "section": "Payouts and acquisitions",
+        "kind": "original-application",
+        "lecture": 23,
+        "chapters": [
+          16,
+          17
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 16, 17",
+        "exercise": "Exercise_Lec23.tex · Question 2 (no-tax variant)"
+      },
+      "unit": "million shares",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec23-dividend-wealth",
+      "type": "multiple-choice",
+      "topic": "Cash plus remaining equity",
+      "prompt": "What is one original share plus its cash dividend worth immediately after payout?",
+      "context": "An all-equity firm worth $500 million has 25 million shares. It borrows $100 million and pays the proceeds as a special dividend. Assume perfect markets without taxes or distress costs, fair debt pricing, and unchanged operations. The investor keeps the share.",
+      "answer": "c",
+      "explanation": "$20 in total: a $16 share plus a $4 cash dividend.",
+      "detail": "The dividend is \\(100/25=4\\) dollars per share. Remaining equity is \\(500-100=400\\) million, so the ex-dividend price is \\(400/25=16\\) dollars. Total wealth is \\(16+4=20\\), the original share price.",
+      "misconception": "The price drop is offset by cash received. A special dividend does not reduce the number of shares.",
+      "source": {
+        "file": "Lec23_MM_Applications_core.tex",
+        "section": "Payouts and acquisitions",
+        "kind": "original-application",
+        "lecture": 23,
+        "chapters": [
+          16,
+          17
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 16, 17",
+        "exercise": "Exercise_Lec23.tex · Question 3 (no-tax variant)"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "$16, because the cash dividend does not count as wealth."
+        },
+        {
+          "id": "b",
+          "text": "$24, because borrowing creates an extra $4 per share."
+        },
+        {
+          "id": "c",
+          "text": "$20: $16 in stock plus $4 in cash."
+        },
+        {
+          "id": "d",
+          "text": "$25, because the dividend retires shares."
+        }
+      ]
+    },
+    {
+      "id": "lec23-acquisition-npv",
+      "type": "numerical",
+      "topic": "Acquisition surplus",
+      "prompt": "What is the gain to the buyer’s original shareholders, in millions of dollars?",
+      "context": "A buyer pays $90 million for a target worth $80 million on its own. Synergies add $25 million of present value. The acquisition is financed with fairly priced new equity. Assume no taxes, transaction costs, debt, or other effects.",
+      "answer": 15,
+      "explanation": "$15 million: target value plus synergies minus the purchase price.",
+      "detail": "The acquired operations add \\(80+25=105\\) million of value. Subtract the \\(90\\) million paid: \\(NPV=105-90=15\\). New investors receive fair value for their cash; the original owners retain the project surplus.",
+      "misconception": "Synergies alone are not the buyer’s gain. Part of the synergy can be paid to the seller through the acquisition price.",
+      "source": {
+        "file": "Lec23_MM_Applications_core.tex",
+        "section": "Payouts and acquisitions",
+        "kind": "original-application",
+        "lecture": 23,
+        "chapters": [
+          26
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 26",
+        "exercise": "Exercise_Lec23.tex · Questions 4–5 (no-tax variant)"
+      },
+      "unit": "million dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec23-forward-pe",
+      "type": "numerical",
+      "topic": "Risk and valuation multiples",
+      "prompt": "What is the forward P/E ratio?",
+      "context": "A firm pays all expected earnings as dividends forever, has no growth, and has a 20% cost of equity. Assume the dividend perpetuity model applies. Enter the ratio, not a percentage.",
+      "answer": 5,
+      "explanation": "5 times: with no growth and full payout, forward P/E is 1 divided by the cost of equity.",
+      "detail": "Price is expected next-year earnings divided by \\(r_E\\). Dividing price by those earnings gives \\(P/E=1/r_E=1/0.20=5\\). Higher required equity returns lower this multiple, holding the payout and growth assumptions fixed.",
+      "misconception": "Enter the required return as 0.20 in the formula. EPS growth from leverage is not, by itself, value creation.",
+      "source": {
+        "file": "Lec23_MM_Applications_core.tex",
+        "section": "Multiples and buyouts",
+        "kind": "original-application",
+        "lecture": 23,
+        "chapters": [
+          8,
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 8, 16",
+        "exercise": "Exercise_Lec23.tex · Question 6"
+      },
+      "unit": "times",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "lec23-lbo-multiple",
+      "type": "numerical",
+      "topic": "LBO equity returns",
+      "prompt": "What is the sponsor’s multiple of invested equity capital?",
+      "context": "A sponsor buys a firm for an enterprise value of $300 million using $180 million of debt and $120 million of equity. At exit, enterprise value is $360 million and remaining debt is $120 million. There is no excess cash, interim payout, fee, or exit tax. Enter the equity multiple.",
+      "answer": 2,
+      "explanation": "2 times: exit equity is $240 million compared with $120 million invested.",
+      "detail": "Exit equity equals enterprise value less debt: \\(360-120=240\\) million. The equity multiple is \\(240/120=2\\). Debt paydown and growth in enterprise value both contribute to the sponsor’s equity gain.",
+      "misconception": "Use equity at entry and exit, not the ratio of enterprise values. A multiple is not an annualized return.",
+      "source": {
+        "file": "Lec23_MM_Applications_core.tex",
+        "section": "Multiples and buyouts",
+        "kind": "original-application",
+        "lecture": 23,
+        "chapters": [
+          26
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 26",
+        "exercise": "Exercise_Lec23.tex · Question 7 (simplified exit scenario)"
+      },
+      "unit": "times",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    }
+  ]
+}

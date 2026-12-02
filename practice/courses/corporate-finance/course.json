@@ -2,12 +2,259 @@
   "id": "corporate-finance",
   "title": "Corporate Finance",
   "topic": "Exam prep & lecture practice",
-  "description": "Three exam-prep sets, then six lecture topics. Five questions at a time.",
+  "description": "Seven six-question Final Exam Prep sets from Mock Final C, three Quiz 2 prep sets, and five-question practice for Lectures 15–20 and 23–27.",
   "units": [
+    {
+      "id": "final-exam-prep",
+      "kind": "exam-prep",
+      "title": "Final Exam Prep",
+      "description": "Mock Final C, in seven independent courses of six questions. Original questions, numbers, and answer choices; no Star Wars knowledge needed. Enter numerical answers to two decimals when needed.",
+      "notice": "These sets reproduce Mock Final C for practice; they do not promise the questions on the final. Lecture practice covers broader material. Not every lecture question or topic will be on the exam. Follow your instructor’s final-exam guidance.",
+      "lessons": [
+        {
+          "id": "final-exam-prep-1",
+          "title": "Set 1 · Returns, risk & information",
+          "description": "Mock Final C · Questions 1–6. Compounding, efficiency, diversification, and CAPM.",
+          "minutes": 5,
+          "icon": "chart",
+          "file": "final-exam-prep-1.json",
+          "questions": [
+            {
+              "id": "final-c-q01",
+              "topic": "Mock C · Q1 · Arithmetic versus compounded returns"
+            },
+            {
+              "id": "final-c-q02",
+              "topic": "Mock C · Q2 · Total risk versus systematic risk"
+            },
+            {
+              "id": "final-c-q03",
+              "topic": "Mock C · Q3 · Strong-form efficiency"
+            },
+            {
+              "id": "final-c-q04",
+              "topic": "Mock C · Q4 · News relative to expectations"
+            },
+            {
+              "id": "final-c-q05",
+              "topic": "Mock C · Q5 · Limits of diversification"
+            },
+            {
+              "id": "final-c-q06",
+              "topic": "Mock C · Q6 · CAPM compensation for systematic risk"
+            }
+          ]
+        },
+        {
+          "id": "final-exam-prep-2",
+          "title": "Set 2 · CAPM & financing",
+          "description": "Mock Final C · Questions 7–12. Project risk, MM, tax shields, and portfolio beta.",
+          "minutes": 5,
+          "icon": "bolt",
+          "file": "final-exam-prep-2.json",
+          "questions": [
+            {
+              "id": "final-c-q07",
+              "topic": "Mock C · Q7 · Interpretation of zero beta"
+            },
+            {
+              "id": "final-c-q08",
+              "topic": "Mock C · Q8 · Project-specific discount rates"
+            },
+            {
+              "id": "final-c-q09",
+              "topic": "Mock C · Q9 · MM Proposition I and deleveraging"
+            },
+            {
+              "id": "final-c-q10",
+              "topic": "Mock C · Q10 · Interest tax shields"
+            },
+            {
+              "id": "final-c-q11",
+              "topic": "Mock C · Q11 · Expected market return"
+            },
+            {
+              "id": "final-c-q12",
+              "topic": "Mock C · Q12 · Portfolio beta"
+            }
+          ]
+        },
+        {
+          "id": "final-exam-prep-3",
+          "title": "Set 3 · Capital structure & control",
+          "description": "Mock Final C · Questions 13–18. WACC, leverage, new equity, and the board.",
+          "minutes": 5,
+          "icon": "layers",
+          "file": "final-exam-prep-3.json",
+          "questions": [
+            {
+              "id": "final-c-q13",
+              "topic": "Mock C · Q13 · Cost of debt from MM Proposition II"
+            },
+            {
+              "id": "final-c-q14",
+              "topic": "Mock C · Q14 · Market-value financing weights from WACC"
+            },
+            {
+              "id": "final-c-q15",
+              "topic": "Mock C · Q15 · Levered value with corporate taxes"
+            },
+            {
+              "id": "final-c-q16",
+              "topic": "Mock C · Q16 · Deleveraging and equity risk"
+            },
+            {
+              "id": "final-c-q17",
+              "topic": "Mock C · Q17 · Equity issuance and shareholder wealth"
+            },
+            {
+              "id": "final-c-q18",
+              "topic": "Mock C · Q18 · Board versus shareholder authority"
+            }
+          ]
+        },
+        {
+          "id": "final-exam-prep-4",
+          "title": "Set 4 · Governance & distress",
+          "description": "Mock Final C · Questions 19–24. Voting, financial distress, debt overhang, and hedging.",
+          "minutes": 5,
+          "icon": "radar",
+          "file": "final-exam-prep-4.json",
+          "questions": [
+            {
+              "id": "final-c-q19",
+              "topic": "Mock C · Q19 · Annual versus staggered board elections"
+            },
+            {
+              "id": "final-c-q20",
+              "topic": "Mock C · Q20 · Liquidity versus solvency"
+            },
+            {
+              "id": "final-c-q21",
+              "topic": "Mock C · Q21 · Marginal trade-off in leverage"
+            },
+            {
+              "id": "final-c-q22",
+              "topic": "Mock C · Q22 · Choosing liquidation versus reorganization"
+            },
+            {
+              "id": "final-c-q23",
+              "topic": "Mock C · Q23 · Debt overhang and debt reduction"
+            },
+            {
+              "id": "final-c-q24",
+              "topic": "Mock C · Q24 · Direction of a futures hedge"
+            }
+          ]
+        },
+        {
+          "id": "final-exam-prep-5",
+          "title": "Set 5 · Payoffs & protection",
+          "description": "Mock Final C · Questions 25–30. Abandonment, buybacks, priority, agency conflicts, and calls.",
+          "minutes": 5,
+          "icon": "book",
+          "file": "final-exam-prep-5.json",
+          "questions": [
+            {
+              "id": "final-c-q25",
+              "topic": "Mock C · Q25 · Real option to abandon"
+            },
+            {
+              "id": "final-c-q26",
+              "topic": "Mock C · Q26 · Shares retired in a debt-financed repurchase"
+            },
+            {
+              "id": "final-c-q27",
+              "topic": "Mock C · Q27 · Residual equity recovery under strict priority"
+            },
+            {
+              "id": "final-c-q28",
+              "topic": "Mock C · Q28 · Creditor payoff under shareholders' project choice"
+            },
+            {
+              "id": "final-c-q29",
+              "topic": "Mock C · Q29 · Creditor benefit from a new project"
+            },
+            {
+              "id": "final-c-q30",
+              "topic": "Mock C · Q30 · Hedged input cost when calls expire unexercised"
+            }
+          ]
+        },
+        {
+          "id": "final-exam-prep-6",
+          "title": "Set 6 · Markets & corporate value",
+          "description": "Mock Final C · Questions 31–36. News, trading costs, business risk, acquisitions, and EPS.",
+          "minutes": 5,
+          "icon": "chart",
+          "file": "final-exam-prep-6.json",
+          "questions": [
+            {
+              "id": "final-c-q31",
+              "topic": "Mock C · Q31 · Monetary-policy surprise and valuation"
+            },
+            {
+              "id": "final-c-q32",
+              "topic": "Mock C · Q32 · Distinguishing weak and semi-strong efficiency"
+            },
+            {
+              "id": "final-c-q33",
+              "topic": "Mock C · Q33 · Trading costs and apparent arbitrage opportunities"
+            },
+            {
+              "id": "final-c-q34",
+              "topic": "Mock C · Q34 · Combined-business beta and cost of capital"
+            },
+            {
+              "id": "final-c-q35",
+              "topic": "Mock C · Q35 · Acquisition surplus and financing irrelevance"
+            },
+            {
+              "id": "final-c-q36",
+              "topic": "Mock C · Q36 · EPS and forward P/E after a repurchase"
+            }
+          ]
+        },
+        {
+          "id": "final-exam-prep-7",
+          "title": "Set 7 · Ownership & incentives",
+          "description": "Mock Final C · Questions 37–42. Shareholder wealth, project choice, proxies, and takeover defenses.",
+          "minutes": 5,
+          "icon": "layers",
+          "file": "final-exam-prep-7.json",
+          "questions": [
+            {
+              "id": "final-c-q37",
+              "topic": "Mock C · Q37 · Original equity value after new equity finances investment"
+            },
+            {
+              "id": "final-c-q38",
+              "topic": "Mock C · Q38 · Special dividend versus repurchase and total shareholder wealth"
+            },
+            {
+              "id": "final-c-q39",
+              "topic": "Mock C · Q39 · Going-concern value versus old equity recovery"
+            },
+            {
+              "id": "final-c-q40",
+              "topic": "Mock C · Q40 · Project choice and the allocation of payoffs"
+            },
+            {
+              "id": "final-c-q41",
+              "topic": "Mock C · Q41 · Proxy voting versus acquisition financing"
+            },
+            {
+              "id": "final-c-q42",
+              "topic": "Mock C · Q42 · Poison pill versus other takeover terms"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "exam-prep",
       "kind": "exam-prep",
-      "title": "Exam prep",
+      "title": "Quiz 2 exam prep",
       "description": "Three short sets based on Homework 3 and Mock Quizzes 2A and 2B. Multiple choice and fill-in-number practice using the same tested formulas.",
       "notice": "The lecture practice below covers a broader range of material. Not every lecture question or topic will be on the exam. Use the homework, Quiz 2A/2B, and your instructor’s exam guidance to focus your preparation.",
       "lessons": [
@@ -326,6 +573,196 @@
             {
               "id": "lec20-debt-limits",
               "topic": "Where the tax-only model stops"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lecture-23",
+      "kind": "lecture",
+      "title": "Lecture 23 · MM applications",
+      "description": "Buybacks, dividends, acquisitions, valuation multiples, and LBOs.",
+      "lessons": [
+        {
+          "id": "lec23-mm-applications",
+          "title": "MM applications",
+          "description": "Buybacks, dividends, acquisitions, valuation multiples, and LBOs.",
+          "minutes": 5,
+          "icon": "layers",
+          "file": "lec23-mm-applications.json",
+          "questions": [
+            {
+              "id": "lec23-shares-retired",
+              "topic": "Debt-funded repurchases"
+            },
+            {
+              "id": "lec23-dividend-wealth",
+              "topic": "Cash plus remaining equity"
+            },
+            {
+              "id": "lec23-acquisition-npv",
+              "topic": "Acquisition surplus"
+            },
+            {
+              "id": "lec23-forward-pe",
+              "topic": "Risk and valuation multiples"
+            },
+            {
+              "id": "lec23-lbo-multiple",
+              "topic": "LBO equity returns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lecture-24",
+      "kind": "lecture",
+      "title": "Lecture 24 · Corporate governance",
+      "description": "Board oversight, proxy votes, takeover defenses, and executive incentives.",
+      "lessons": [
+        {
+          "id": "lec24-corporate-governance",
+          "title": "Corporate governance",
+          "description": "Board oversight, proxy votes, takeover defenses, and executive incentives.",
+          "minutes": 5,
+          "icon": "radar",
+          "file": "lec24-corporate-governance.json",
+          "questions": [
+            {
+              "id": "lec24-board-oversight",
+              "topic": "Who monitors management?"
+            },
+            {
+              "id": "lec24-proxy-votes",
+              "topic": "Votes without buying shares"
+            },
+            {
+              "id": "lec24-poison-pill-price",
+              "topic": "Poison-pill dilution"
+            },
+            {
+              "id": "lec24-executive-options",
+              "topic": "Convex executive pay"
+            },
+            {
+              "id": "lec24-takeover-holdout",
+              "topic": "The takeover free-rider problem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lecture-25",
+      "kind": "lecture",
+      "title": "Lecture 25 · Financial distress & bankruptcy",
+      "description": "Liquidity, distress costs, reorganization, priority, and creditor coordination.",
+      "lessons": [
+        {
+          "id": "lec25-financial-distress",
+          "title": "Financial distress & bankruptcy",
+          "description": "Liquidity, distress costs, reorganization, priority, and creditor coordination.",
+          "minutes": 5,
+          "icon": "book",
+          "file": "lec25-financial-distress.json",
+          "questions": [
+            {
+              "id": "lec25-liquidity-solvency",
+              "topic": "Cash is not solvency"
+            },
+            {
+              "id": "lec25-tradeoff-value",
+              "topic": "Tax shields minus distress costs"
+            },
+            {
+              "id": "lec25-reorganization-value",
+              "topic": "Preserving operating value"
+            },
+            {
+              "id": "lec25-creditor-recovery",
+              "topic": "The priority waterfall"
+            },
+            {
+              "id": "lec25-creditor-coordination",
+              "topic": "Coordinating a restructuring"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lecture-26",
+      "kind": "lecture",
+      "title": "Lecture 26 · Agency problems",
+      "description": "Risk shifting, loan pricing, debt overhang, and financing incentives.",
+      "lessons": [
+        {
+          "id": "lec26-agency-problems",
+          "title": "Agency problems",
+          "description": "Risk shifting, loan pricing, debt overhang, and financing incentives.",
+          "minutes": 5,
+          "icon": "layers",
+          "file": "lec26-agency-problems.json",
+          "questions": [
+            {
+              "id": "lec26-risk-shifting",
+              "topic": "Shareholders versus firm value"
+            },
+            {
+              "id": "lec26-fair-loan",
+              "topic": "Lenders anticipate the gamble"
+            },
+            {
+              "id": "lec26-owner-net",
+              "topic": "Who bears anticipated agency costs?"
+            },
+            {
+              "id": "lec26-debt-overhang",
+              "topic": "A good project equity may reject"
+            },
+            {
+              "id": "lec26-senior-financing",
+              "topic": "Restoring investment incentives"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lecture-27",
+      "kind": "lecture",
+      "title": "Lecture 27 · Risk management & real options",
+      "description": "Futures, swaps, call hedges, and the value of waiting or abandoning.",
+      "lessons": [
+        {
+          "id": "lec27-risk-management",
+          "title": "Risk management & real options",
+          "description": "Futures, swaps, call hedges, and the value of waiting or abandoning.",
+          "minutes": 5,
+          "icon": "bolt",
+          "file": "lec27-risk-management.json",
+          "questions": [
+            {
+              "id": "lec27-futures-hedge",
+              "topic": "Hedging a future purchase"
+            },
+            {
+              "id": "lec27-swap-rate",
+              "topic": "Fixing a floating borrowing cost"
+            },
+            {
+              "id": "lec27-call-hedge-cost",
+              "topic": "Capping an input cost"
+            },
+            {
+              "id": "lec27-delay-option",
+              "topic": "The value of waiting"
+            },
+            {
+              "id": "lec27-abandon-option",
+              "topic": "Choosing whether to exit"
             }
           ]
         }

@@ -1,0 +1,246 @@
+{
+  "id": "final-exam-prep-6",
+  "title": "Set 6 · Markets & corporate value",
+  "description": "Mock Final C · Questions 31–36. News, trading costs, business risk, acquisitions, and EPS.",
+  "minutes": 5,
+  "icon": "chart",
+  "questions": [
+    {
+      "id": "final-c-q31",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q31 · Monetary-policy surprise and valuation",
+      "prompt": "What is the most likely immediate response of the broad stock index?",
+      "context": "At Jedi Asset Management, investors expect the Fed to raise its policy rate by 25 basis points. It instead raises the rate by 75 basis points. Assume market discount rates rise above their previously expected levels, while forecasts of positive corporate cash flows and equity risk premia remain unchanged.",
+      "answer": "d",
+      "explanation": "The relevant news is the increase relative to expectations, not merely the fact that rates rose.",
+      "detail": "The relevant news is the increase relative to expectations, not merely the fact that rates rose. With cash-flow forecasts and risk premia fixed, higher discount rates lower stock values; the percentage price change need not equal the policy-rate surprise.",
+      "misconception": "The price response depends on the discount-rate surprise; it need not equal the change in the policy rate.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 31",
+        "kind": "adapted",
+        "lecture": 16,
+        "chapters": [
+          8,
+          12
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 8, 12"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "It rises because the larger rate increase must signal stronger cash flows under these assumptions."
+        },
+        {
+          "id": "b",
+          "text": "It is unchanged because investors expected some increase."
+        },
+        {
+          "id": "c",
+          "text": "It must fall by exactly \\(0.50\\%\\), matching the policy-rate surprise."
+        },
+        {
+          "id": "d",
+          "text": "It falls because the higher-than-expected discount rates reduce present values."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q32",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q32 · Distinguishing weak and semi-strong efficiency",
+      "prompt": "Which conclusion follows from this finding alone?",
+      "context": "Obi-Wan finds that a strategy using only already-public earnings releases systematically earns abnormal, risk-adjusted returns after trading costs. The strategy uses information beyond past prices and trading volume.",
+      "answer": "a",
+      "explanation": "Semi-strong efficiency requires all public information to be reflected in prices.",
+      "detail": "Semi-strong efficiency requires all public information to be reflected in prices. The finding also contradicts strong-form efficiency, which includes public information, but it does not independently refute weak-form efficiency using historical trading data alone.",
+      "misconception": "Public earnings releases are more information than just past prices and trading volume.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 32",
+        "kind": "adapted",
+        "lecture": 16,
+        "chapters": [
+          12
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 12"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "It contradicts semi-strong efficiency, but does not by itself establish that historical trading data can earn abnormal returns."
+        },
+        {
+          "id": "b",
+          "text": "It is fully consistent with semi-strong efficiency because financial statements are public."
+        },
+        {
+          "id": "c",
+          "text": "It contradicts only strong-form efficiency because every earnings release is private information."
+        },
+        {
+          "id": "d",
+          "text": "It proves that every investor can earn abnormal returns from past stock prices."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q33",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q33 · Trading costs and apparent arbitrage opportunities",
+      "prompt": "What should C-3PO conclude?",
+      "context": "R2-D2 identifies a pricing discrepancy that would generate a certain gross profit of $0.40 per unit if all trades were executed simultaneously at quoted prices. Executing and closing the complete strategy costs $0.60 per unit, with no cheaper execution method available.",
+      "answer": "b",
+      "explanation": "Net profit is \\(0.40-0.60=-\\$0.20\\) per unit.",
+      "detail": "Net profit is \\(0.40-0.60=-\\$0.20\\) per unit. Information processing alone does not remove the trading costs that prevent exploiting an apparent opportunity.",
+      "misconception": "A gross pricing discrepancy does not guarantee a profitable trade after execution costs.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 33",
+        "kind": "adapted",
+        "lecture": 16,
+        "chapters": [
+          12
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 12"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Faster computation makes the $0.60 trading cost disappear."
+        },
+        {
+          "id": "b",
+          "text": "The strategy loses $0.20 per unit after costs, so detecting the discrepancy does not establish a profitable trade."
+        },
+        {
+          "id": "c",
+          "text": "The strategy earns $1.00 per unit because costs add to the payoff."
+        },
+        {
+          "id": "d",
+          "text": "Any pricing discrepancy proves that trading costs are irrelevant to market efficiency."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q34",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q34 · Combined-business beta and cost of capital",
+      "prompt": "Under the CAPM, what is the combined company's cost of equity?",
+      "context": "Naboo Foods is worth $300 million and has beta 0.6; Corellian Droids is worth $100 million and has beta 1.4. They merge without synergies or changes in operating cash flows or risks. Neither firm nor the combined company has debt. The risk-free rate is \\(3\\%\\) and the market risk premium is \\(5\\%\\).",
+      "answer": "c",
+      "explanation": "7%: the combined value-weighted beta is 0.8, so CAPM gives 3% + 0.8 × 5%.",
+      "detail": "The combined beta is \\((300/400)(0.6)+(100/400)(1.4)=0.8\\). Its cost of equity is \\(3\\%+0.8(5\\%)=7\\%\\). Weights are based on market values, not on giving each business equal weight.",
+      "misconception": "Combine the business betas using market values, then apply the market risk premium once.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 34",
+        "kind": "adapted",
+        "lecture": 18,
+        "chapters": [
+          13,
+          14
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 13, 14"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "\\(8\\%\\)."
+        },
+        {
+          "id": "b",
+          "text": "\\(10\\%\\)."
+        },
+        {
+          "id": "c",
+          "text": "\\(7\\%\\)."
+        },
+        {
+          "id": "d",
+          "text": "\\(4\\%\\)."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q35",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q35 · Acquisition surplus and financing irrelevance",
+      "prompt": "What is the change in the wealth of Resistance's original shareholders?",
+      "context": "Resistance Robotics plans to pay $80 million for a business worth $70 million on its own. The acquisition adds $20 million in synergy value beyond the firms' standalone values. The price and synergies are the same whether Resistance borrows or issues equity. Assume no taxes, transaction costs, or financial-distress costs; all new securities are fairly priced, existing creditors neither gain nor lose, and financing does not affect operations.",
+      "answer": "a",
+      "explanation": "A $10 million gain under either financing method: $70 million plus $20 million of synergies less the $80 million price.",
+      "detail": "The acquired business and synergies add \\(70+20=\\$90\\) million of value for a price of $80 million. Original shareholders gain the $10 million NPV; fairly priced financing does not change that gain.",
+      "misconception": "Subtract the purchase price from target value plus synergies. Fair financing does not create a second gain.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 35",
+        "kind": "adapted",
+        "lecture": 23,
+        "chapters": [
+          26
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 26"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "A $10 million gain under either financing method."
+        },
+        {
+          "id": "b",
+          "text": "A $20 million gain under either financing method."
+        },
+        {
+          "id": "c",
+          "text": "A $10 million loss under either financing method."
+        },
+        {
+          "id": "d",
+          "text": "A gain with debt but no gain with equity because new shareholders capture every synergy."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q36",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q36 · EPS and forward P/E after a repurchase",
+      "prompt": "What are expected EPS and the forward P/E ratio after the repurchase?",
+      "context": "Mandalore Tools is initially all-equity financed, with equity worth $480 million, 24 million shares, and expected annual earnings of $48 million. It borrows $120 million at \\(4\\%\\) annual interest and uses all proceeds to repurchase shares at the pre-transaction fair price. Assume no taxes, transaction costs, or financial-distress costs, no growth, full payout of earnings, and unchanged operations.",
+      "answer": "d",
+      "explanation": "EPS is $2.40 and forward P/E is 8.33. Earnings become $43.2 million across 18 million shares; price stays $20.",
+      "detail": "The initial price is \\(480/24=\\$20\\), so the repurchase retires \\(120/20=6\\) million shares. Expected earnings become \\(48-0.04(120)=\\$43.2\\) million, giving EPS \\(43.2/18=\\$2.40\\). Remaining equity is $360 million across 18 million shares, so price remains $20 and forward P/E is \\(20/2.40=8.33\\).",
+      "misconception": "Higher EPS does not imply a higher share price. Leverage also changes the required return and P/E.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 36",
+        "kind": "adapted",
+        "lecture": 23,
+        "chapters": [
+          16,
+          17
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 16, 17"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "EPS $2.00; P/E 10.00."
+        },
+        {
+          "id": "b",
+          "text": "EPS $1.80; P/E 11.11."
+        },
+        {
+          "id": "c",
+          "text": "EPS $2.40; P/E 6.25."
+        },
+        {
+          "id": "d",
+          "text": "EPS $2.40; P/E 8.33."
+        }
+      ]
+    }
+  ]
+}

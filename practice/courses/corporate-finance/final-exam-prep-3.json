@@ -1,0 +1,200 @@
+{
+  "id": "final-exam-prep-3",
+  "title": "Set 3 · Capital structure & control",
+  "description": "Mock Final C · Questions 13–18. WACC, leverage, new equity, and the board.",
+  "minutes": 5,
+  "icon": "layers",
+  "questions": [
+    {
+      "id": "final-c-q13",
+      "type": "numerical",
+      "topic": "Mock C · Q13 · Cost of debt from MM Proposition II",
+      "prompt": "Using MM Proposition II, what is its cost of debt?",
+      "context": "Corellian Engineering has an unlevered cost of capital of \\(10\\%\\), a cost of equity of \\(14\\%\\), and a market-value debt-to-equity ratio of 1. Assume perfect capital markets without taxes.",
+      "answer": 6,
+      "explanation": "The equation is \\(14\\%=10\\%+1(10\\%-r_D)\\), so \\(r_D=6\\%\\).",
+      "detail": "The equation is \\(14\\%=10\\%+1(10\\%-r_D)\\), so \\(r_D=6\\%\\).",
+      "misconception": "The debt rate is below the unlevered rate here; leverage raises the equity rate above it.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 13",
+        "kind": "adapted",
+        "lecture": 19,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 16"
+      },
+      "unit": "%",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "final-c-q14",
+      "type": "numerical",
+      "topic": "Mock C · Q14 · Market-value financing weights from WACC",
+      "prompt": "What percentage of total market value is financed with debt?",
+      "context": "Naboo Motors has an after-tax WACC of \\(9\\%\\), a cost of equity of \\(12\\%\\), and a cost of debt of \\(5\\%\\). Its corporate tax rate is \\(20\\%\\), and it can use all interest deductions. Debt and equity are its only sources of financing.",
+      "answer": 37.5,
+      "explanation": "37.5% of market value is debt: solve the weighted average using a 4% after-tax debt cost.",
+      "detail": "The after-tax cost of debt is \\(5\\%(1-0.20)=4\\%\\). Solving \\(9\\%=(1-D/V)12\\%+(D/V)4\\%\\) gives \\(D/V=(12-9)/(12-4)=0.375\\).",
+      "misconception": "D/V is the debt weight; D/E is a different ratio. Only the debt cost receives the tax adjustment.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 14",
+        "kind": "adapted",
+        "lecture": 20,
+        "chapters": [
+          14,
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 14, 16"
+      },
+      "unit": "%",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "final-c-q15",
+      "type": "numerical",
+      "topic": "Mock C · Q15 · Levered value with corporate taxes",
+      "prompt": "What is the firm's total value including the interest tax shield?",
+      "context": "Endor Timber's operating assets would be worth $150 million without debt. It maintains $60 million of permanent debt and faces a \\(25\\%\\) corporate tax rate. Assume sufficient taxable income, tax-shield risk equal to debt risk, and no other financing benefits or costs.",
+      "answer": 165,
+      "explanation": "$165 million: $150 million of operating value plus a $15 million interest tax shield.",
+      "detail": "The shield is worth \\(0.25(60)=\\$15\\) million. Levered firm value is \\(150+15=\\$165\\) million.",
+      "misconception": "Add the tax shield, not the debt principal, to the unlevered operating value.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 15",
+        "kind": "adapted",
+        "lecture": 20,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 16"
+      },
+      "unit": "million dollars",
+      "absoluteTolerance": 0.005,
+      "relativeTolerance": 0
+    },
+    {
+      "id": "final-c-q16",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q16 · Deleveraging and equity risk",
+      "prompt": "What happens to the required return on equity after the debt is retired?",
+      "context": "Lando's Cloud City Gas issues equity and retires all its debt at fair value. Assume perfect capital markets without taxes, unchanged operations, and an initial borrowing rate below the unlevered cost of capital.",
+      "answer": "b",
+      "explanation": "With \\(D/E=0\\), MM Proposition II gives \\(r_E=r_U\\).",
+      "detail": "With \\(D/E=0\\), MM Proposition II gives \\(r_E=r_U\\). Removing financial leverage reduces the additional risk borne by equity, but operating risk remains.",
+      "misconception": "Eliminating debt removes financial leverage, not the underlying business risk.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 16",
+        "kind": "adapted",
+        "lecture": 19,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 16"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "It rises because equity financing is always more expensive."
+        },
+        {
+          "id": "b",
+          "text": "It falls to the unlevered cost of capital as financial leverage is removed."
+        },
+        {
+          "id": "c",
+          "text": "It falls to zero because the firm can no longer default on debt."
+        },
+        {
+          "id": "d",
+          "text": "It remains above its previous level because there are more shares."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q17",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q17 · Equity issuance and shareholder wealth",
+      "prompt": "What happens to the original shareholders?",
+      "context": "Resistance Robotics issues fairly priced new equity to finance a positive-NPV investment. Assume perfect capital markets, no taxes or transaction costs, and no debt.",
+      "answer": "d",
+      "explanation": "New investors receive a claim worth their contribution, while the investment creates value beyond that contribution.",
+      "detail": "New investors receive a claim worth their contribution, while the investment creates value beyond that contribution. The original shareholders capture the project's NPV; a lower ownership percentage does not imply lower wealth.",
+      "misconception": "A smaller fraction of a larger firm can be worth more. Ownership dilution alone does not measure a wealth loss.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 17",
+        "kind": "adapted",
+        "lecture": 23,
+        "chapters": [
+          16
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 16"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "They necessarily lose wealth because their ownership percentage falls."
+        },
+        {
+          "id": "b",
+          "text": "All project gains go to new investors because they supply the cash."
+        },
+        {
+          "id": "c",
+          "text": "Their wealth is unchanged because the share issue is fairly priced."
+        },
+        {
+          "id": "d",
+          "text": "Their wealth increases by the project's NPV even though their ownership percentage falls."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q18",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q18 · Board versus shareholder authority",
+      "prompt": "Under the corporate-governance structure covered in class, who normally has authority to replace the CEO?",
+      "context": "Leia helps elect a new majority of directors at Imperial Logistics.",
+      "answer": "c",
+      "explanation": "Shareholders elect directors, and the board oversees management and can replace the CEO.",
+      "detail": "Shareholders elect directors, and the board oversees management and can replace the CEO. Winning support in a board election does not give an individual shareholder unilateral management authority.",
+      "misconception": "Winning a board election does not let one shareholder act as the CEO’s employer.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 18",
+        "kind": "adapted",
+        "lecture": 24,
+        "chapters": [
+          1,
+          8
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapters 1, 8"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Leia personally, even if she is not a director."
+        },
+        {
+          "id": "b",
+          "text": "The company's largest customer."
+        },
+        {
+          "id": "c",
+          "text": "The board of directors."
+        },
+        {
+          "id": "d",
+          "text": "Any shareholder who casts a vote against the incumbent CEO."
+        }
+      ]
+    }
+  ]
+}

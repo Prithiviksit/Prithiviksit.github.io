@@ -227,10 +227,10 @@ export function validateCourse(course, lessons) {
         );
       if (q.type === "multiple-choice") {
         check(
-          q.options?.length === 4 &&
-            new Set(q.options.map((o) => o.id)).size === 4 &&
+          q.options?.length >= 4 && q.options.length <= 5 &&
+            new Set(q.options.map((o) => o.id)).size === q.options.length &&
             q.options.every((o) => o.id && o.text),
-          `${q.id}: four distinct choices`,
+          `${q.id}: four or five distinct choices`,
         );
         check(
           q.options.some((o) => o.id === q.answer),

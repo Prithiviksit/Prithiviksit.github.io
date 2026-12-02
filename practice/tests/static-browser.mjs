@@ -8,6 +8,8 @@ import { createSession } from "../js/logic.js";
 import { root, lessons, lectureLessons } from "./validate.mjs";
 
 const url = process.env.BASE_URL || "http://127.0.0.1:8765/practice/";
+const lessonFiles = new Set(lessons.map(l => `${l.id}.json`));
+const isLessonURL = u => lessonFiles.has(new URL(u).pathname.split("/").at(-1));
 const launch = {
   headless: true,
   ...(process.env.BROWSER_EXECUTABLE
@@ -51,9 +53,7 @@ try {
   assert.ok(!initial.some((u) => /katex/.test(u)), "No initial math download");
   assert.ok(
     !initial.some((u) =>
-      /\/(exam-prep-[123]|lec15-capital-markets|lec16-market-efficiency|lec17-risk-return|lec18-capm|lec19-capital-structure|lec20-debt-taxes)\.json$/.test(
-        new URL(u).pathname,
-      ),
+      isLessonURL(u),
     ),
     "No initial question files",
   );
@@ -77,9 +77,7 @@ try {
   // Skip straight to lesson four, independent of all other topics.
   await start(page, "lec18-capm");
   const files = requests.filter((r) =>
-    /\/(exam-prep-[123]|lec15-capital-markets|lec16-market-efficiency|lec17-risk-return|lec18-capm|lec19-capital-structure|lec20-debt-taxes)\.json$/.test(
-      new URL(r.url).pathname,
-    ),
+    isLessonURL(r.url),
   );
   assert.deepEqual(
     [...new Set(files.map((r) => new URL(r.url).pathname.split("/").at(-1)))],
@@ -251,7 +249,7 @@ try {
   assert.equal((await read(updated)).xp, previous.xp + 10);
   await curriculum.close();
   console.log(
-    "PASS previous curriculum retains XP/history/scores/attempts and opens all nine topics without a reset.",
+    "PASS previous curriculum retains XP/history/scores/attempts and opens all current topics without a reset.",
   );
 
   const reviewContext = await browser.newContext();

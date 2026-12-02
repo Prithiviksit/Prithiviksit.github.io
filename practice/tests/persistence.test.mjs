@@ -6,6 +6,7 @@ import {
   lessons as allLessons,
   lectureLessons as lessons,
   prepLessons,
+  finalLessons,
 } from "./validate.mjs";
 import {
   createProgressStore,
@@ -270,4 +271,53 @@ test("adding lectures 19 and 20 preserves exam prep and an unfinished lecture", 
   for (const key of ["xp", "lessons", "history", "completedSessions", "questions"])
     assert.deepEqual(p[key], before[key]);
   assert.ok(lessons.slice(4).every((l) => !p.lessons[l.id]));
+});
+
+
+test("final-prep expansion preserves old records and resumes an independent six-question attempt", () => {
+  const p = emptyProgress();
+  const old = prepLessons[0];
+  activateSession(p, old, old.questions);
+  for (const [i, q] of old.questions.entries()) {
+    p.active.index = i;
+    p.active.cards[i].draft = q.answer;
+    submit(p, q);
+  }
+  finish(p);
+  const lecture = lessons.find(l => l.id === "lec20-debt-taxes");
+  activateSession(p, lecture, lecture.questions);
+  p.active.cards[0].draft = "2";
+  submit(p, lecture.questions[0]);
+  p.active.index = 1;
+  p.active.cards[1].draft = "400";
+  const before = structuredClone(p);
+  assert.equal(reconcileContent(p, allLessons), false);
+  assert.deepEqual(p, before);
+  const final = finalLessons[6];
+  activateSession(p, final, final.questions);
+  assert.equal(p.active.cards.length, 6);
+  for (let i = 0; i < 5; i++) {
+    p.active.index = i;
+    p.active.cards[i].draft = final.questions[i].answer;
+    submit(p, final.questions[i]);
+  }
+  p.active.index = 5;
+  p.active.cards[5].draft = final.questions[5].answer;
+  const savedFinal = structuredClone(p.active);
+  assert.deepEqual(p.paused[`lesson:${lecture.id}`], before.active);
+  const storage = memoryStorage();
+  const store = createProgressStore(localStorageAdapter(storage));
+  store.save(p);
+  const loaded = store.load();
+  activateSession(loaded, lecture, lecture.questions);
+  assert.deepEqual(loaded.active, before.active);
+  activateSession(loaded, final, final.questions);
+  assert.deepEqual(loaded.active, savedFinal);
+  submit(loaded, final.questions[5]);
+  const result = finish(loaded);
+  assert.equal(result.score, 100);
+  assert.equal(result.xp, 84);
+  assert.deepEqual(loaded.lessons[old.id], before.lessons[old.id]);
+  assert.deepEqual(loaded.history.slice(0, before.history.length), before.history);
+  assert.equal(loaded.xp, before.xp + result.xp);
 });

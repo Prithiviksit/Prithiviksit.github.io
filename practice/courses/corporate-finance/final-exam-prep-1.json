@@ -1,0 +1,243 @@
+{
+  "id": "final-exam-prep-1",
+  "title": "Set 1 · Returns, risk & information",
+  "description": "Mock Final C · Questions 1–6. Compounding, efficiency, diversification, and CAPM.",
+  "minutes": 5,
+  "icon": "chart",
+  "questions": [
+    {
+      "id": "final-c-q01",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q1 · Arithmetic versus compounded returns",
+      "prompt": "Which statement correctly describes his investment?",
+      "context": "Luke invests $100 in Tatooine Solar. The stock earns \\(50\\%\\) in the first year and loses \\(50\\%\\) in the second year, with no dividends.",
+      "answer": "b",
+      "explanation": "Final wealth is \\(100(1.50)(0.50)=\\$75\\), while the arithmetic average is \\((50\\%-50\\%)/2=0\\%\\).",
+      "detail": "Final wealth is \\(100(1.50)(0.50)=\\$75\\), while the arithmetic average is \\((50\\%-50\\%)/2=0\\%\\). The geometric average is negative because compounded wealth falls.",
+      "misconception": "An arithmetic average does not compound wealth. The second loss applies to the larger, $150 balance.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 1",
+        "kind": "adapted",
+        "lecture": 15,
+        "chapters": [
+          12
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 12"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "It ends at $100 because the arithmetic average return is zero."
+        },
+        {
+          "id": "b",
+          "text": "It ends at $75 even though the arithmetic average annual return is zero."
+        },
+        {
+          "id": "c",
+          "text": "It ends at $50 because the second year's loss applies to the original investment only."
+        },
+        {
+          "id": "d",
+          "text": "It ends at $125 because gains compound but losses do not."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q02",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q2 · Total risk versus systematic risk",
+      "prompt": "What can she conclude from this information alone?",
+      "context": "Leia finds that Alderaan Foods and Coruscant Droids have the same annual return standard deviation.",
+      "answer": "d",
+      "explanation": "Standard deviation measures total volatility, while beta measures exposure to market risk.",
+      "detail": "Standard deviation measures total volatility, while beta measures exposure to market risk. Equal total volatility does not imply equal systematic risk or equal CAPM expected returns.",
+      "misconception": "Total volatility and market exposure are different measures of risk.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 2",
+        "kind": "adapted",
+        "lecture": 17,
+        "chapters": [
+          13
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 13"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "They have the same beta."
+        },
+        {
+          "id": "b",
+          "text": "They must have the same expected return under the CAPM."
+        },
+        {
+          "id": "c",
+          "text": "They must respond identically to every market shock."
+        },
+        {
+          "id": "d",
+          "text": "They have the same total return volatility, but their betas can differ."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q03",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q3 · Strong-form efficiency",
+      "prompt": "Which market-efficiency hypothesis does this directly contradict?",
+      "context": "An Imperial analyst can systematically earn abnormal, risk-adjusted returns using confidential Death Star contract information before it becomes public.",
+      "answer": "a",
+      "explanation": "Strong-form efficiency requires prices to reflect private as well as public information.",
+      "detail": "Strong-form efficiency requires prices to reflect private as well as public information. Profits based on private information do not by themselves refute the weaker hypotheses.",
+      "misconception": "Semi-strong efficiency concerns public information; confidential information belongs to the strong-form test.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 3",
+        "kind": "adapted",
+        "lecture": 16,
+        "chapters": [
+          12
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 12"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Strong-form efficiency."
+        },
+        {
+          "id": "b",
+          "text": "Weak-form efficiency, because confidential contracts are historical trading data."
+        },
+        {
+          "id": "c",
+          "text": "Semi-strong-form efficiency, because it requires all private information to be priced in."
+        },
+        {
+          "id": "d",
+          "text": "None, because only retail investors are covered by market-efficiency hypotheses."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q04",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q4 · News relative to expectations",
+      "prompt": "What immediate price change should the earnings announcement alone cause?",
+      "context": "Investors already expect Naboo Motors to report EPS of $6, up from $4 last year. Padmé announces EPS of exactly $6, with no new guidance or other information. Assume discount rates and expected future cash flows remain unchanged.",
+      "answer": "c",
+      "explanation": "The expected earnings increase was already reflected in the price.",
+      "detail": "The expected earnings increase was already reflected in the price. With no revision to future cash flows or discount rates, the announcement creates no additional change in value.",
+      "misconception": "Compare the announcement with expectations, not just last year’s earnings.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 4",
+        "kind": "adapted",
+        "lecture": 16,
+        "chapters": [
+          12
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 12"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "An increase of \\(50\\%\\) because EPS rose by \\(50\\%\\)."
+        },
+        {
+          "id": "b",
+          "text": "A decrease because investors dislike predictable earnings."
+        },
+        {
+          "id": "c",
+          "text": "No change, because the announcement contains no surprise."
+        },
+        {
+          "id": "d",
+          "text": "An increase of exactly $2 per share."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q05",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q5 · Limits of diversification",
+      "prompt": "Which statement is correct?",
+      "context": "Han replaces his investment in a single cargo company with a broad stock portfolio. An unexpected economy-wide recession then reduces profits across many industries.",
+      "answer": "b",
+      "explanation": "An economy-wide recession is a common source of risk.",
+      "detail": "An economy-wide recession is a common source of risk. Holding many stocks can reduce the importance of individual firms' shocks without eliminating systematic risk.",
+      "misconception": "A broad portfolio can still fall when many firms face the same adverse shock.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 5",
+        "kind": "adapted",
+        "lecture": 17,
+        "chapters": [
+          13
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 13"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "His diversified portfolio cannot lose value."
+        },
+        {
+          "id": "b",
+          "text": "Diversification reduces firm-specific risk but does not eliminate exposure to the recession."
+        },
+        {
+          "id": "c",
+          "text": "A recession becomes firm-specific risk when enough stocks are held."
+        },
+        {
+          "id": "d",
+          "text": "Every loss on one stock must be offset by a gain on another."
+        }
+      ]
+    },
+    {
+      "id": "final-c-q06",
+      "type": "multiple-choice",
+      "topic": "Mock C · Q6 · CAPM compensation for systematic risk",
+      "prompt": "Under the CAPM, how do their expected returns compare?",
+      "context": "Rey compares two stocks with the same beta. Jakku Salvage has more firm-specific risk than Resistance Robotics.",
+      "answer": "a",
+      "explanation": "The CAPM prices systematic risk through beta.",
+      "detail": "The CAPM prices systematic risk through beta. Additional diversifiable risk does not increase the required expected return in this model.",
+      "misconception": "Under CAPM, diversifiable risk does not earn an additional expected-return premium.",
+      "source": {
+        "file": "Mock_Final_C_2026.tex",
+        "section": "Question 6",
+        "kind": "adapted",
+        "lecture": 18,
+        "chapters": [
+          13
+        ],
+        "textbook": "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed. — Chapter 13"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "They are equal because their betas are equal."
+        },
+        {
+          "id": "b",
+          "text": "Jakku Salvage must have a higher expected return because all risk earns a premium."
+        },
+        {
+          "id": "c",
+          "text": "Resistance Robotics must have a higher expected return because it is safer."
+        },
+        {
+          "id": "d",
+          "text": "The stock with the higher dollar share price must have the higher expected return."
+        }
+      ]
+    }
+  ]
+}
