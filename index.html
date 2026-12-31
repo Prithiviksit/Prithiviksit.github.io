@@ -1117,7 +1117,7 @@ layout: null
             <section class="white-bg pt-80 pb-80" id="off-equilibrium" aria-labelledby="off-equilibrium-title">
                 <div class="container">
                     <div class="section-title text-center"><h1 id="off-equilibrium-title">Off Equilibrium</h1></div>
-                    {% assign essays = site.pages | where: "section_name", "Off Equilibrium" | where: "published", true | sort: "date" | reverse %}
+                    {% assign essays = site.pages | where: "section_name", "Off Equilibrium" | where: "published", true | where_exp: "essay", "essay.hide_from_home != true" | sort: "date" | reverse %}
                     <div style="margin-top: 30px">
                         {% for essay in essays limit: 3 %}
                         <article style="border-left: 3px solid #cfb87c; padding-left: 20px; margin-bottom: 24px">
