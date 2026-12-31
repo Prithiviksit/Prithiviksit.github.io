@@ -9,7 +9,6 @@ lead: "Elizabeth Warren and Bernie Moreno want to scrap the Social Security payr
 permalink: /off-equilibrium/a-tax-on-having-a-boss.html
 date: 2026-12-31T09:00:00-07:00
 published: true
-hide_from_home: true
 unlisted: true
 ---
 
