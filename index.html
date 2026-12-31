@@ -54,7 +54,7 @@ layout: null
                                         <li><a href="#about">About</a></li>
                                         <li><a href="#research">Research</a></li>
                                         <li><a href="#fun-stuff">Fun Stuff</a></li>
-                                        <li><a href="/off-equilibrium/">Off Equilibrium</a></li>
+                                        <li><a href="#off-equilibrium">Off Equilibrium</a></li>
                                         <!--<li><a href="#teaching">Teaching</a></li>-->
                                         <!--<li><a href="#resume">Resume</a></li>-->
                                         <!--<li><a href="#thoughts">Thoughts</a></li>-->
@@ -94,7 +94,7 @@ layout: null
                         <li><a href="#about">About</a></li>
                         <li><a href="#research">Research</a></li>
                                         <li><a href="#fun-stuff">Fun Stuff</a></li>
-                                        <li><a href="/off-equilibrium/">Off Equilibrium</a></li>
+                                        <li><a href="#off-equilibrium">Off Equilibrium</a></li>
                         <!--<li><a href="#teaching">Teaching</a></li>-->
                         <!--<li><a href="#resume">Resume</a></li>-->
                         <!--<li><a href="#thoughts">Thoughts</a></li>-->
@@ -1113,6 +1113,24 @@ layout: null
                 </div>
             </section>
             <!-- Fun Stuff area end -->
+
+            <section class="white-bg pt-80 pb-80" id="off-equilibrium" aria-labelledby="off-equilibrium-title">
+                <div class="container">
+                    <div class="section-title text-center"><h1 id="off-equilibrium-title">Off Equilibrium</h1></div>
+                    {% assign essays = site.pages | where: "section_name", "Off Equilibrium" | where: "published", true | sort: "date" | reverse %}
+                    <div style="margin-top: 30px">
+                        {% for essay in essays limit: 3 %}
+                        <article style="border-left: 3px solid #cfb87c; padding-left: 20px; margin-bottom: 24px">
+                            <h2 style="font-size: 22px; line-height: 1.4; margin: 0 0 8px; text-transform: none">
+                                <a style="color: #66501f; text-decoration: underline; text-underline-offset: 3px" href="{{ essay.url | relative_url }}">{{ essay.title | escape }}</a>
+                            </h2>
+                            <p style="max-width: 72ch">{{ essay.lead | escape }}</p>
+                        </article>
+                        {% endfor %}
+                        <a href="{{ '/off-equilibrium/' | relative_url }}" style="color: #66501f">All Off Equilibrium essays →</a>
+                    </div>
+                </div>
+            </section>
 
             <!-- Call to action start -->
             <div class="call-to-action gray-bg pt-100 pb-110" id="contact">
