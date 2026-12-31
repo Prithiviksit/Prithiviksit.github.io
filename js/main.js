@@ -8,6 +8,7 @@
     $(function() {
         $("#main-menu li a, #slide-nav li a, .demo-action-btn a").bind('click', function(event) {
             var $anchor = $(this);
+            if (!/^#.+/.test($anchor.attr('href'))) return;
             $('html, body').stop().animate({
                 scrollTop: $($anchor.attr('href')).offset().top
             }, 1250, 'easeInOutExpo');
