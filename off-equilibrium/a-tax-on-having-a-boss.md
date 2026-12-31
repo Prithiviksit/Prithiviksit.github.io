@@ -5,8 +5,7 @@ description: "What a pilot and a dentist earning the same salary tell us about w
 group: Social Security
 section_name: Off Equilibrium
 section_url: /off-equilibrium/
-subtitle: "The employer pays half. What if you own the employer?"
-lead: "A pilot and a dentist each earn 300,000 dollars a year. Both report that every penny comes from wages. Which one is more likely to be self-employed?"
+lead: "Elizabeth Warren and Bernie Moreno want to scrap the Social Security payroll tax cap. A pilot and a dentist each earn 300,000 dollars in wages. Who would bear more of the cost?"
 permalink: /off-equilibrium/a-tax-on-having-a-boss.html
 date: 2026-12-31T09:00:00-07:00
 published: true
@@ -14,7 +13,28 @@ hide_from_home: true
 unlisted: true
 ---
 
-The dentist, by a rather large margin.
+In their [June op-ed](https://www.warren.senate.gov/newsroom/press-releases/warren-moreno-pen-nyt-op-ed-our-bipartisan-plan-to-save-social-security/), the two senators make a straightforward argument about fairness.
+Someone making 50,000 dollars pays the tax on every dollar of wages.
+Someone making 500,000 pays it on barely more than a third.
+Why should the fraction fall as you earn more?
+
+Take the simplest version of their proposal.
+Remove the [2026 cap of 184,500 dollars](https://www.ssa.gov/oact/COLA/cbb.html) and leave the definition of taxable earnings alone.
+I'll set aside what additional benefits, if any, the contributions buy.
+
+## The same tax on the same salary
+
+If you look at the pilot’s and the dentist’s pay stubs, the answer is a tie.
+They each earn 115,500 dollars above the cap.
+The employee pays 6.2% on those extra wages and the employer pays another 6.2%.
+
+| Additional annual tax, in dollars | Pilot | Dentist |
+|:---|---:|---:|
+| Employee pays | 7,161 | 7,161 |
+| Employer pays | 7,161 | 7,161 |
+| **Total** | **14,322** | **14,322** |
+
+But whose money pays the employer’s half?
 
 I took the [2024 American Community Survey](https://www.census.gov/programs-surveys/acs/microdata/access/2024.html), picked out people earning at least 250,000 dollars, and threw out everyone who reported even a dollar of self-employment income or loss.
 That left me with 546 pilots and 417 dentists.
@@ -32,33 +52,8 @@ She owns the practice.
 The practice pays her a salary.
 [The Census Bureau](https://www2.census.gov/programs-surveys/acs/tech_docs/subject_definitions/2024_ACSSubjectDefinitions.pdf) has perfectly good reasons to count her as a wage earner.
 
-So does the IRS.
-Which brings me to Social Security.
-
-## The same tax on the same salary
-
-In June, [Elizabeth Warren and Bernie Moreno](https://www.warren.senate.gov/newsroom/press-releases/warren-moreno-pen-nyt-op-ed-our-bipartisan-plan-to-save-social-security/) made a bipartisan case for lifting the cap on earnings subject to Social Security taxes.
-Someone making 50,000 dollars pays the tax on every dollar of wages.
-Someone making 500,000 pays it on barely more than a third.
-Why should the fraction fall as you earn more?
-
-Take the simplest version of their proposal.
-Remove the [2026 cap of 184,500 dollars](https://www.ssa.gov/oact/COLA/cbb.html) and leave the definition of taxable earnings alone.
-I'll set aside what additional benefits, if any, the contributions buy.
-
-Our pilot and dentist each earn 115,500 dollars above the cap.
-The employee pays 6.2% on those extra wages and the employer pays another 6.2%.
-
-| Additional annual tax, in dollars | Pilot | Dentist |
-|:---|---:|---:|
-| Employee pays | 7,161 | 7,161 |
-| Employer pays | 7,161 | 7,161 |
-| **Total** | **14,322** | **14,322** |
-
-Suppose the dentist owns the practice outright.
-Whose money is the second 7,161?
-
-Hers, of course.
+Suppose our dentist owns the practice outright.
+She pays the second 7,161 dollars too.
 Every extra dollar her practice pays in tax is a dollar less in profit for her.
 The pilot, at least for the duration of a fixed salary contract, has somebody else to pay the other half.
 
@@ -142,6 +137,39 @@ The survey doesn't tell me whether the corporation elected S status, how much pr
 The 6,200 dollars is the value of a particular choice **if it is available**.
 I can't infer from the survey how many dentists could make it.
 
+## Two doctors in the same hospital
+
+Suppose you injure your eye and go to the ER.
+The emergency physician examines you and calls in an ophthalmologist.
+They treat the same patient in the same room.
+Do they work for the same people?
+
+The [American Medical Association’s 2024 survey](https://www.ama-assn.org/system/files/2024-prp-pp-characteristics.pdf#page=11) gives us a reason to ask.
+
+| 2024 survey | Emergency medicine | Ophthalmology |
+|:---|---:|---:|
+| Physicians working in a wholly physician-owned practice | 33.2% | 70.4% |
+| Average share of pay from salary | 63% | 35% |
+| Average share of pay tied to productivity | 18% | 57% |
+
+The first row describes who owns the practice.
+A young ophthalmologist working for three senior partners counts toward the 70.4% even if she owns none of it.
+The [last two rows](https://www.ama-assn.org/sites/ama-assn.org/files/2026-03/2024-prp-phy-compensation.pdf#page=13) describe how doctors get paid and exclude solo practitioners.
+Neither comparison is restricted to high earners.
+
+It is tempting to look at the 35% and conclude that the ophthalmologist has sheltered the other 65% from payroll taxes.
+Suppose the partners pay her an extra 500 dollars for every operation she performs.
+They have changed how they calculate her wages.
+The payment still counts as wages for payroll tax purposes.
+
+Now suppose the partners offer to sell her a share of the practice.
+For the first time, she has a claim on what the practice earns even on a day when she performs no operations at all.
+Whether any of that income falls outside the payroll tax depends in part on how the practice is organized.
+
+That gives us a different question to ask about scrapping the cap.
+If ownership carries a larger tax advantage, how much more would she pay to buy in?
+And if the senior partners raise the buy-in price, who gets the tax advantage?
+
 ## Why doesn't the pilot become a contractor?
 
 For one thing, sending the airline an invoice wouldn't by itself get the pilot out of Social Security taxes.
@@ -188,7 +216,7 @@ Once we tax every dollar of salary, how much more valuable have we made the righ
 **A note on the data.**
 I used the 2024 one-year ACS public use person files, civilian respondents employed at the time of the survey, and person weights.
 Earnings are wages and salaries plus net self-employment income over the preceding 12 months, adjusted to 2024 dollars.
-The opening comparison requires exactly zero net self-employment income.
+The first survey comparison requires exactly zero net self-employment income.
 The ownership measure is class of worker code 7 for the main job.
 The wage share divides total weighted wages by total weighted earnings within each occupation.
 Counts are unweighted and percentages are weighted.
