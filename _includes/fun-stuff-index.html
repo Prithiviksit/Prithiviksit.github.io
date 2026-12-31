@@ -1,4 +1,4 @@
-{% assign fun_articles = site.pages | where: 'layout', 'fun-article' | where: 'published', true | sort: 'date' | reverse %}
+{% assign fun_articles = site.pages | where: 'layout', 'fun-article' | where: 'published', true | where_exp: "article", "article.unlisted != true" | sort: 'date' | reverse %}
 {% assign discovered_groups = fun_articles | map: 'group' | uniq | sort_natural %}
 {% assign group_order = site.fun_stuff_group_order | concat: discovered_groups | uniq %}
 <div class="fun-tabs" aria-label="Fun Stuff groups">
