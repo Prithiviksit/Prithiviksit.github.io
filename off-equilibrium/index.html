@@ -1,0 +1,19 @@
+---
+layout: fun-article
+title: "Off Equilibrium"
+description: "Xiaobo Yu on how people respond to economic policy."
+section_name: Home
+section_url: /
+group: Policy essays
+permalink: /off-equilibrium/
+lead: "What happens to a policy once people start responding to it?"
+---
+{% assign essays = site.pages | where: "section_name", "Off Equilibrium" | where: "published", true | sort: "date" | reverse %}
+{% for essay in essays %}
+<section style="border-top: 1px solid #cfb87c; margin-top: 36px; padding-top: 22px">
+  <div class="eyebrow"><time datetime="{{ essay.date | date_to_xmlschema }}">{{ essay.date | date: "%B %-d, %Y" }}</time> · {{ essay.group | escape }}</div>
+  <h2 style="margin: 8px 0 12px"><a href="{{ essay.url | relative_url }}">{{ essay.title | escape }}</a></h2>
+  <p>{{ essay.lead | escape }}</p>
+  <a href="{{ essay.url | relative_url }}">Read the analysis →</a>
+</section>
+{% endfor %}
