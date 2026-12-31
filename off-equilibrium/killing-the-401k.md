@@ -13,31 +13,23 @@ published: true
 unlisted: true
 ---
 
-## Where the 342 billion comes from
+## A 1% tax on retirement balances
 
-I came across an interesting suggestion near the end of [Matt Bruenig’s criticism of Jessica Riedl](https://www.peoplespolicyproject.org/2026/12/28/jessica-riedl-is-a-hack/).
-Riedl was concerned about how much wealth older Americans hold.
-Why, Bruenig asked, go after Social Security when so much of that wealth sits in tax-favored retirement accounts?
+Matt Bruenig, [criticizing Jessica Riedl](https://www.peoplespolicyproject.org/2026/12/28/jessica-riedl-is-a-hack/) for going after Social Security while older Americans sit on large tax-favored retirement balances, floats an annual tax on 401(k) and IRA balances.
+On the 34.22 trillion dollars he counts, 0.1% raises 34.22 billion a year and 1% raises 342.2 billion.
+The multiplication is right.
+The question is how much money would still be there to tax.
 
-Bruenig considered two possible annual taxes on 401(k) and IRA balances.
-On the 34.22 trillion dollars he counted, a 0.1% tax would raise 34.22 billion dollars a year.
-A 1% tax would raise 342.2 billion.
-That multiplication is easy.
-What I want to know is how much money would still be there to tax.
-
-Suppose everyone knows the rules before the tax takes effect.
-I can change where I put my next paycheck, decide what to do with the money I have already saved, and eventually negotiate a different compensation package with my employer.
-Let's take those decisions one at a time.
+Assume the rules are known before the tax takes effect.
+I get three decisions: where the next paycheck goes, what to do with money already saved, and eventually what compensation package to negotiate.
+Start with the first two; the compensation package comes back at the end, once we know who holds the money.
 
 ## Would you put another dollar in?
 
-For now, suppose your employer contributes nothing.
-You can buy the same index fund in a traditional 401(k) or in an ordinary brokerage account.
-Which account should you use?
-
-Start with 100,000 dollars of pretax savings.
-I'm using a round number to make the comparison easy.
-You can think of it as many small contributions scaled up to the same amount, since you can't ordinarily defer that much salary into a 401(k) in a single year.
+Start with no employer contribution.
+Same index fund, traditional 401(k) or brokerage account.
+Take 100,000 dollars of pretax savings — a round number; read it as many small contributions scaled up, since nobody defers that much salary in one year.
+Baseline assumptions:
 
 | Assumption | Value |
 |:---|---:|
@@ -47,12 +39,9 @@ You can think of it as many small contributions scaled up to the same amount, si
 | Tax on capital gains when you sell | 15% |
 | Years until you spend the money | 30 |
 
-In the brokerage account you start with 80,000 dollars after income tax.
-You pay capital gains tax only on the gain when you sell.
-In the 401(k) you start with the full 100,000 and pay income tax on everything you take out.
-
-Here is what you get, in today's dollars.
-I discount all three outcomes at the same 10% so we can see how much of our original savings survives each tax treatment.
+In the brokerage account you invest 80,000 after income tax and pay capital gains tax on the gain when you sell.
+In the 401(k) you invest the full 100,000 and pay income tax on everything you take out.
+Discounting all three outcomes at 10%, in today's dollars:
 
 | Where you save | After-tax value today |
 |:---|---:|
@@ -60,62 +49,55 @@ I discount all three outcomes at the same 10% so we can see how much of our orig
 | Brokerage account | 68,688 |
 | Traditional 401(k) with the annual tax | 60,828 |
 
-There is a small puzzle in the first row.
-What happened to the benefit of postponing a 20% income tax for 30 years?
+The first row looks like a puzzle: where did the benefit of postponing a 20% tax for 30 years go?
+There isn't one.
+The government owns one fifth of every share in your 401(k), lets you invest its share for 30 years, then takes back its share **including everything that share earned**.
+You end up exactly where paying upfront and investing 80,000 tax-free would have put you.
 
-Imagine the government owns one fifth of every share in your 401(k).
-It lets you invest its share for 30 years, then takes back its share **including everything that share earned**.
-You end up with precisely what you would have had if you had paid the income tax upfront and invested the remaining 80,000 dollars tax-free.
+So the whole advantage over the brokerage account is avoiding capital gains tax.
+That is worth 11,312 dollars here.
+The annual tax — the levy, from here on — costs 19,172.
+The next dollar goes in the brokerage account.
 
-The advantage over the brokerage account is that you avoid the capital gains tax.
-That saves you 11,312 dollars.
-The proposed annual tax costs you 19,172.
+## Why the levy eventually wins
 
-I'd put the next dollar in the brokerage account.
-
-## Where does the tax advantage come from?
-
-Here is the calculation if you want to try it with your own numbers.
-Let $$B$$ be the pretax amount, $$T$$ the number of years until you spend it, and $$r$$ the annual return.
-For each dollar invested in a brokerage account, the fraction you keep in present value is
+The same comparison in general.
+Let $$B$$ be the pretax amount, $$T$$ the years until you spend it, $$r$$ the annual return, and $$\tau_g$$ the capital gains rate.
+Per dollar invested in a brokerage account, the fraction you keep in present value is
 
 $$
-A(T)=1-g+\frac{g}{(1+r)^T}.
+A(T)=1-\tau_g+\frac{\tau_g}{(1+r)^T}.
 $$
 
-Why the last term?
-You pay the capital gains tax rate $$g$$ only on the profit.
-Imagine paying it on the entire sale and then getting a refund of $$g$$ dollars for the original dollar you invested.
-The first term is what you keep from the sale, and the last term is the value today of that refund.
+The rate $$\tau_g$$ applies only to the profit.
+Equivalently: pay $$\tau_g$$ on the entire sale, then get $$\tau_g$$ refunded for the original dollar.
+The first term is what you keep from the sale; the last is the refund in today's dollars.
 
-Now compare the two accounts.
+Write $$\tau_0$$ for today's income tax rate, $$\tau_T$$ for the rate at withdrawal, and $$\lambda$$ for the annual levy on the opening balance.
 
 $$
 \begin{aligned}
 V_{\rm brokerage}&=B(1-\tau_0)A(T),\\
 V_{\rm 401(k)}&=B(1-\tau_T)q^T,\\
-q&=\frac{1+r-w}{1+r}.
+q&=\frac{1+r-\lambda}{1+r}.
 \end{aligned}
 $$
 
-- $$1-\tau_0$$ is the share of today's paycheck you have left after income tax to invest outside the plan.
-- $$1-\tau_T$$ is the share of your eventual 401(k) withdrawal you keep after income tax.
-- $$w$$ is the annual levy on the opening balance. At a 10% return and a 1% levy, each dollar grows to 1.09 instead of 1.10.
-- $$q$$ compares those two amounts. After 30 years, $$q^{30}$$ is about 0.76. You have lost almost a quarter of the wealth you would otherwise have accumulated.
+$$1-\tau_0$$ is what is left of today's paycheck after income tax; $$1-\tau_T$$ is what you keep of the eventual withdrawal.
+At a 10% return and a 1% levy, a dollar grows to 1.09 instead of 1.10, and $$q$$ is the ratio.
+After 30 years $$q^{30}$$ is about 0.76: almost a quarter of the accumulated wealth, gone.
 
-There is an asymmetry here.
-The most the capital gains tax can take in present value is $$g$$ times the amount you invested outside the plan.
-The wealth tax takes another bite every year.
-For any positive levy smaller than the gross return, $$q^T$$ eventually approaches zero.
-Given enough time, even a small annual tax can wipe out the advantage of keeping an unmatched contribution in the account until the spending date.
+The asymmetry is the whole story.
+In present value the capital gains tax can take at most $$\tau_g$$ times what you invested outside the plan — a one-time haircut with a ceiling.
+The wealth tax takes another bite every year, and for any positive levy below the gross return, $$q^T$$ goes to zero as $$T$$ grows.
+Give it enough time and even a small annual tax wipes out the advantage of contributing with no employer money behind it.
+At 1% and 30 years, we are already well past that point.
 
 ## Would you take the old money out?
 
-Now suppose the 100,000 dollars is already in the 401(k).
-At 35, even if the plan lets you cash out, you would ordinarily owe an additional 10% early withdrawal tax.
-You would have only 70,000 dollars left to invest.
-
-That changes the answer.
+Different question, different answer.
+The 100,000 dollars is already in the 401(k).
+At 35, cashing out — if the plan even lets you — ordinarily means income tax plus the additional 10% early withdrawal tax, leaving 70,000 to invest.
 
 | Years until you spend the money | Leave it in the taxed 401(k) | Move it without penalty | Move it with penalty |
 |---:|---:|---:|---:|
@@ -126,51 +108,40 @@ That changes the answer.
 | 30 | 60,828 | 68,688 | 60,102 |
 | 40 | 55,519 | 68,265 | 59,732 |
 
-All figures are after-tax values in today's dollars.
-Each column follows one strategy all the way to the spending date.
+After-tax values in today's dollars, each column following one strategy to the spending date.
 
-At 35, if I plan to spend the money at 65, I'd leave the old money where it is.
-Paying the penalty would cost me 726 dollars more than staying.
-Yet I would stop contributing immediately.
+At 35, spending at 65, I leave the old money where it is: paying the penalty costs 726 dollars more than staying.
+And I stop contributing immediately.
+Both decisions are correct; they are answers to different questions.
 
-At 60, I face a more interesting choice.
-I might keep the money I expect to spend at 65 in the 401(k) and move the money I expect to spend at 80 to a brokerage account.
-**The same retiree can have both a five-year and a twenty-year investment horizon.**
+At 60 it gets more interesting.
+Money earmarked for spending at 65 stays in the 401(k); money earmarked for 80 moves to the brokerage account.
+**The same retiree has both a five-year and a twenty-year horizon**, and the levy treats those dollars completely differently.
 
-The first whole year in which moving wins is year 12 without the penalty and year 32 with it.
-These comparisons leave out the option of waiting a few years and reconsidering.
-[Plan rules can restrict access](https://www.irs.gov/retirement-plans/plan-participant-employee/401k-resource-guide-plan-participants-general-distribution-rules), the additional tax generally ends at 59½, and a large withdrawal can push you into a higher tax bracket.
-A worker who would like to move the money may have to wait, or may prefer to withdraw gradually.
+Back to the 35-year-old baseline: moving first wins in year 12 without the penalty, year 32 with it.
+The table holds each strategy fixed; waiting a few years and reconsidering is often better still.
+[Plan rules can restrict access](https://www.irs.gov/retirement-plans/plan-participant-employee/401k-resource-guide-plan-participants-general-distribution-rules), the additional tax generally ends at 59½, and a large withdrawal can push you into a higher bracket — so the exit, when it comes, may be gradual.
 
-## When would you get out?
+## When should you get out?
 
-You can also choose *when* to leave.
-Suppose you withdraw the entire balance after $$s$$ years, reinvest what you keep, and spend it at year $$T$$.
+Withdrawal timing is itself a choice.
+Cash out after $$s$$ years, reinvest, spend at year $$T$$:
 
 $$
 V(s)=B\,q^s(1-\tau_s-p_s)A(T-s).
 $$
 
-Read the formula from left to right.
-
-1. Start with the existing balance $$B$$.
-2. Pay the annual levy for the $$s$$ years you stay in the plan. The balance is now worth $$Bq^s$$ in today's dollars.
-3. Subtract income tax $$\tau_s$$ and any early withdrawal penalty $$p_s$$. Both apply to the pretax distribution.
-4. Invest the proceeds in the brokerage account for the remaining $$T-s$$ years. Only gains earned after the transfer are taxable there.
-
-Set $$s=0$$ to cash out today or $$s=T$$ to stay until the end.
-The best response is the permitted withdrawal date with the largest value.
-In particular, you may prefer to wait until the penalty expires and then leave immediately.
+Left to right: start with $$B$$; pay the levy for $$s$$ years, leaving $$Bq^s$$ in today's dollars; subtract income tax $$\tau_s$$ and any penalty $$p_s$$, both on the pretax distribution; invest the rest outside for $$T-s$$ years, where only post-transfer gains are taxable.
+$$s=0$$ is cashing out today, $$s=T$$ is staying to the end.
+Pick the permitted date with the largest value.
+Often that means waiting for the penalty to expire and leaving immediately after.
 
 ## Try it with your own numbers
 
-The calculator uses the amount twice.
-First imagine it is pretax pay you are deciding where to invest.
-Then imagine it is already in your 401(k).
-The two decisions can go in opposite directions.
-Choose a comparison and move the horizon marker to see how the answer changes.
-The plots vary the years until you spend the money, holding your age today fixed.
-Try changing the match from zero to 50% and see which decisions change.
+The calculator uses the amount twice: first as pretax pay you are deciding where to invest, then as money already in the 401(k).
+The two decisions can go in opposite directions, and usually do.
+Move the horizon marker and watch the answer flip.
+The match slider and the Employer tab preview the employer argument below; for now, the first two tabs are the two decisions above.
 
 <style>
 #levy{font:14px/1.4 system-ui,sans-serif;color:#213c38;border:1px solid #d6dad3;border-radius:14px;background:white;padding:clamp(12px,2vw,20px);font-variant-numeric:tabular-nums;margin:20px 0}
@@ -304,20 +275,15 @@ el.addEventListener('input',draw);window.addEventListener('resize',draw);draw();
 </script>
 
 All four plots show after-tax values in today's dollars.
-The calculator checks a single full withdrawal at each annual date, assumes immediate vesting, and uses your current tax rate before the spending date and your final rate at that date.
-It applies the penalty before age 59½, so a 59-year-old clears it at the next birthday.
-It ignores mandatory distributions and special exemptions.
-You can type your own [long-term capital gains rate](https://www.irs.gov/taxtopics/tc409) and [payroll tax rate](https://www.irs.gov/taxtopics/tc751) under tax rates.
+The calculator checks a single full withdrawal at each annual date, assumes immediate vesting (any match is yours at once), uses your current tax rate before the spending date and your final rate at that date, applies the penalty before 59½, and ignores mandatory distributions and special exemptions.
+You can enter your own [long-term capital gains rate](https://www.irs.gov/taxtopics/tc409) and [payroll tax rate](https://www.irs.gov/taxtopics/tc751) under tax rates.
 
 ## Who holds the money?
 
-I went to the Federal Reserve's [2022 Survey of Consumer Finances](https://www.federalreserve.gov/econres/scf_2022.htm).
-The survey lets us identify workers who report a positive 401(k) balance at their current employer.
-They represent about 50 million people holding 7.4 trillion dollars.
-This is a narrower group than Bruenig's, which also includes IRAs.
-
-Suppose, for the moment, everyone spends the money at 65.
-Here is how the two decisions line up under the assumptions above.
+So much for one worker. How many workers are in each position, and how much money sits with them?
+The Federal Reserve's [2022 Survey of Consumer Finances (SCF)](https://www.federalreserve.gov/econres/scf_2022.htm) identifies workers with a positive 401(k) balance at their current employer: about 50 million people holding 7.4 trillion dollars.
+Narrower than Bruenig's base, which includes IRAs.
+Assume everyone spends at 65 and apply the baseline assumptions:
 
 | Age | Share of holders | Share of balances | Next dollar | Existing balance |
 |:---|---:|---:|:---|:---|
@@ -327,20 +293,16 @@ Here is how the two decisions line up under the assumptions above.
 | 60–64 | 9.5% | 18.6% | 401(k) | Leave it in |
 | 65 or older | 3.6% | 7.9% | No time left in this example | Spend as assumed |
 
-The youngest group is the most willing to get out and has the least money to take out.
-The largest group faces a different choice.
-They would leave their balances alone and change the destination of their next paycheck.
+The group most willing to leave holds almost none of the money.
+The big group, 34 to 53, leaves its balances alone and redirects the next paycheck.
+New deposits can collapse while the stock of existing assets barely moves — which is exactly the pattern that makes first-year revenue look good and tenth-year revenue look nothing like it.
 
-The annual flow of new deposits could fall sharply while the stock of existing assets barely changes.
+## What if your tax rate falls in retirement?
 
-## Whose tax rate falls in retirement?
-
-The equal income tax rates did a lot of work.
-If I can avoid paying 32% today and pay 22% in retirement, I have a second reason to like my 401(k).
-How much money might be in that position?
-
-Here is the same wealth broken down by age and approximate current federal income tax bracket.
-Each cell is a percentage of **all** the 401(k) dollars in the sample.
+Equal tax rates did real work above.
+Avoid 32% today, pay 22% in retirement, and the 401(k) has a second advantage, on top of avoiding capital gains tax.
+How much of the money sits in that position?
+The same balances by age and approximate current federal bracket, each cell a percentage of **all** 401(k) dollars in the sample:
 
 | Age | 12% or less | 22% | 24% | 32% or more |
 |:---|---:|---:|---:|---:|
@@ -351,9 +313,8 @@ Each cell is a percentage of **all** the 401(k) dollars in the sample.
 | 65 or older | 0.7% | 0.9% | 0.4% | 5.9% |
 | **All ages** | **7.2%** | **24.8%** | **27.7%** | **40.4%** |
 
-About two fifths of the money is in the highest group.
-We don't know what rate these workers will pay when they withdraw.
-So I varied both the tax rate and the date at which they spend the money.
+Two fifths of the money is in the top group.
+Their withdrawal rate is unknowable, so vary it, and the spending age with it.
 
 **Share of holders for whom the next dollar goes further in a brokerage account**
 
@@ -363,24 +324,19 @@ So I varied both the tax rate and the date at which they spend the money.
 | 5 percentage points lower | 46.2% | 71.3% |
 | 10 percentage points lower | 25.7% | 51.3% |
 
-That first figure is easy to misread.
-If 73.5% of workers prefer to put their next dollar elsewhere, how much of next year's contributions disappears?
-We can't tell.
-We'd need to know how much each worker was planning to contribute and how responsive they are to the difference in returns.
-
-And I've left out what is probably the first thing you checked when you signed up for your plan.
+Read the first number carefully.
+73.5% of holders preferring the brokerage account for the next dollar does not mean 73.5% of contributions vanish.
+That depends on how much each worker contributes and how strongly they respond to the return difference, neither of which the survey tells us.
 
 ## How much could the government collect?
 
-Start with the money already in the accounts.
-I added the survey's regular and rollover IRAs to the current-job 401(k)s.
-That gives me 17.60 trillion dollars, of which 7.38 trillion is in the 401(k)s.
-At 1%, the first year's levy would bring in 176 billion dollars if nobody moved.
+Add the survey's regular and rollover IRAs to the current-job 401(k)s: 17.60 trillion dollars, 7.38 trillion of it in 401(k)s.
+At 1%, year one brings in 176 billion if nobody moves.
 
-Suppose the government announces the tax before the first assessment.
-For each owner I compared every annual withdrawal date, including today.
-If cashing out today wins, that balance leaves the tax base.
-If waiting wins, the government collects 1% of the opening balance this year, even if the owner plans to leave next year.
+Now let people move.
+Announce the tax before the first assessment; each owner compares every annual withdrawal date, today included.
+If cashing out today wins, that balance leaves the base.
+If waiting wins, the government collects 1% of the opening balance this year, even from someone leaving next year.
 
 | Assumed spending age | Balance leaving immediately | First-year levy in survey | Scaled to Bruenig's base |
 |:---|---:|---:|---:|
@@ -389,52 +345,40 @@ If waiting wins, the government collects 1% of the opening balance this year, ev
 | 75 | 23.8% | 134 billion | 261 billion |
 | 85 | 51.2% | 86 billion | 167 billion |
 
-Why does the spending age matter so much?
-Consider someone who is 62.
-If she spends at 65, she can avoid only three annual levies by leaving.
-If she spends at 75, she can avoid thirteen, and she already qualifies for a penalty-free withdrawal.
+The spending age matters because it sets how many levies exit avoids.
+A 62-year-old spending at 65 dodges three by leaving; spending at 75 dodges thirteen, penalty-free.
+In the spend-at-75 case about 4.20 trillion leaves at once.
+Block under-60s from cashing out a current-job 401(k) while leaving IRAs accessible and the survey estimate rises from 134 to **146 billion** — about **284 billion** on Bruenig's base.
 
-In the middle case, about 4.20 trillion dollars leaves immediately.
-If I prevent everyone under 60 from cashing out a current-job 401(k), while leaving IRAs accessible, the survey estimate rises from 134 billion to **146 billion dollars**.
-On Bruenig's base that would be about **284 billion**.
-
-The last column simply applies the survey's exit shares to 34.22 trillion dollars.
-That extrapolation assumes the accounts missing from my sample behave like the ones I observe.
-The survey predates Bruenig's figures and omits, among other things, old employer plans and separately reported Roth IRAs.
-I would treat the figures as scenarios, especially since a large one-time distribution could raise the owner's income tax rate substantially.
+The last column applies the survey's exit shares to 34.22 trillion, which assumes the accounts missing from my sample — old employer plans, separately reported Roth IRAs — behave like the ones I see.
+Treat these as scenarios.
+A large one-time distribution also shoves the owner into a higher bracket, which the calculation ignores, so if anything exit is overstated.
 
 These are gross receipts from the levy alone.
-Accelerated withdrawals bring some future income taxes forward, and fewer new contributions shrink the base in later years.
-You cannot multiply the first year's proceeds by ten to score a decade of this policy.
+Accelerated withdrawals pull future income tax forward; fewer new contributions shrink the base later.
+Multiplying year one by ten does not score a decade of this policy.
+
+And so far I have ignored the first thing you checked when you signed up for your plan.
 
 ## Surely you would take the match?
 
-Of course.
-If my employer offers me 50 cents for every dollar I put in, I'd happily take it.
-In fact, in the baseline calculation, every worker in the sample with a positive horizon comes out ahead on a fully vested, matched dollar.
+Yes.
+Fifty cents per dollar is fifty cents.
+In the baseline, every worker in the sample with a positive horizon comes out ahead on a fully vested matched dollar.
+And this is the normal arrangement: in [Vanguard's 2024 data](https://workplace.vanguard.com/content/dam/inst/iig-transformation/insights/pdf/2025/has/2025_How_America_Saves.pdf), 96% of participants were in plans offering a match, most commonly 50 cents per dollar on the first 6% of salary.
 
-This is hardly an obscure arrangement.
-In [Vanguard's 2024 data](https://workplace.vanguard.com/content/dam/inst/iig-transformation/insights/pdf/2025/has/2025_How_America_Saves.pdf), 96% of participants were in plans offering a match.
-The most common formula paid 50 cents per dollar on the first 6% of salary.
+The question is why the employer keeps offering it.
 
-But why would my employer keep offering it?
+I earn 100,000, contribute 6,000, my employer adds 3,000.
+Renegotiate: the employer spends exactly what it spent before.
+What do I ask for?
 
-Suppose I earn 100,000 dollars a year.
-I put in 6,000 and my employer adds 3,000.
-Now imagine we sit down to renegotiate my compensation.
-My employer is willing to spend exactly the same amount on me as before.
-What should I ask for?
+One wrinkle makes this interesting.
+[Employer retirement contributions escape payroll taxes](https://www.irs.gov/retirement-plans/retirement-plan-faqs-regarding-contributions-are-retirement-plan-contributions-subject-to-withholding-for-fica-medicare-or-federal-income-tax); salary does not, even salary I route into the 401(k).
+At a [7.65% employer rate](https://www.irs.gov/taxtopics/tc751), the employer's 3,000 buys only 2,787 dollars of extra salary, before my own taxes.
 
-One complication makes this question particularly interesting.
-[Employer retirement contributions escape payroll taxes](https://www.irs.gov/retirement-plans/retirement-plan-faqs-regarding-contributions-are-retirement-plan-contributions-subject-to-withholding-for-fica-medicare-or-federal-income-tax).
-Salary is subject to payroll taxes on both sides, even when I put it into my 401(k).
-With a [7.65% employer rate](https://www.irs.gov/taxtopics/tc751), my employer's 3,000 dollars buys me only 2,787 dollars of extra salary, before my own taxes.
-
-There is a third possibility.
-My employer could simply put the 3,000 dollars into my retirement account **without requiring me to put in the 6,000**.
-
-Here is how much the three deals are worth to me over 30 years, in today's dollars.
-I hold my other compensation fixed and compare only the money affected by the deal.
+Or the employer puts the 3,000 into my account **without requiring my 6,000**.
+Three deals, 30 years, today's dollars, other compensation held fixed:
 
 | What my employer does | What I do with my 6,000 | After-tax value |
 |:---|:---|---:|
@@ -442,83 +386,70 @@ I hold my other compensation fixed and compare only the money affected by the de
 | Replaces the match with salary | Invest after-tax pay outside | 5,852 |
 | Contributes unconditionally | Invest after-tax pay outside | 5,946 |
 
-You can see why the winner changes by following a dollar of the employer's budget.
-If both sides pay the same payroll tax rate $$f$$, the two ways of paying it are worth
+Per dollar of employer budget, with both sides paying payroll tax at rate $$\tau_p$$:
 
 $$
 \begin{aligned}
-V_{\rm salary}&=\frac{1-\tau_0-f}{1+f}A(T),\\
+V_{\rm salary}&=\frac{1-\tau_0-\tau_p}{1+\tau_p}A(T),\\
 V_{\rm employer\ deposit}&=(1-\tau_T)q^T.
 \end{aligned}
 $$
 
-The denominator $$1+f$$ accounts for the employer's payroll tax.
-The numerator subtracts my income tax and my share of payroll tax.
-I invest the remainder outside the plan.
-The employer deposit avoids both payroll taxes but faces the annual levy.
-Once I pass the Social Security wage cap, much of the payroll tax advantage disappears.
+The $$1+\tau_p$$ is the employer's payroll tax; the numerator is what survives my income and payroll taxes to be invested outside.
+The deposit dodges both payroll taxes and eats the levy instead.
+Above the Social Security wage cap — where the Social Security part of payroll tax no longer applies to extra salary — most of that payroll advantage evaporates.
 
-The last comparison between a match and an unconditional deposit requires almost no arithmetic.
-The employer's 3,000 ends up in exactly the same place under the first and third deals.
-All that changes is whether I have to put my own 6,000 in an account I'd rather avoid.
+Match versus unconditional deposit needs almost no arithmetic.
+The employer's 3,000 lands in the same place either way.
+The only difference is whether I must park my own 6,000 in an account I would rather avoid.
+Under a 1% levy, that requirement is a tax on claiming the match, and I would pay to be rid of it.
 
-Now repeat the exercise for a worker already above the Social Security wage cap, keeping the same 3,000 dollar employer budget and other assumptions.
-With only the regular Medicare tax on the extra salary, the cash deal is worth 6,116 dollars.
-It wins.
+Redo it above the wage cap, same 3,000 budget: with only Medicare tax on the extra salary, the cash deal is worth 6,116, against 5,946 for the unconditional deposit, and wins outright.
+For high earners, the employer's best move is to stop contributing to the plan at all and hand over salary.
 
-Real employers design a plan for many workers at once.
-A match can encourage participation, and [plan rules](https://www.irs.gov/publications/p560) give firms reasons to care who participates.
-An unconditional contribution to everyone eligible can also cost more than a match that some workers never claim.
-Our comparison holds cost fixed for one worker who takes the full match.
+Employers design plans for many workers at once, and a match does things this comparison leaves out: it pulls in participants, and [plan rules](https://www.irs.gov/publications/p560) give firms reasons to care who participates.
+An unconditional contribution to everyone eligible also costs more than a match some workers never claim.
+The comparison holds cost fixed for one worker taking the full match — which is the right comparison for that worker's negotiation, and an incomplete one for the firm's plan design.
 
 ## What would disappear first?
 
-I started out wondering whether I would cash out my 401(k).
-I ended up wondering what would be on the benefits page of my next job offer.
+I started out asking whether I would cash out my 401(k).
+I ended up asking what will be on the benefits page of my next job offer.
 
-A 1% tax might collect a great deal of money in its first year.
-The old balances are large, and many people have good reasons to leave them alone.
-The harder question is who will replace those dollars as retirees spend them.
+Year one, a 1% levy collects a lot.
+The old balances are large and most owners should leave them alone.
+The problem is replacement: who puts new money in as retirees spend the old money down?
 
-My guess is that the first thing to disappear would be the contribution above the match.
-The second might be the requirement that you contribute to get the match.
-For some workers the employer contribution itself could go next.
+My guess at the sequence: first the contribution above the match goes.
+Then the requirement to contribute in order to get the match.
+Then, for some workers — the ones above the wage cap, where cash already wins — the employer contribution itself.
 
-If cash beats even an unconditional employer contribution and workers prefer to save outside the plan, who is left to put money in?
-That is how the 401(k) could disappear entirely for some workplaces.
-The numbers also show why I would hesitate to predict that outcome for every employer.
+When cash beats even an unconditional deposit and workers prefer to save outside, nobody is left putting money in.
+That is how the 401(k) disappears entirely at some workplaces.
+The same numbers say it survives at others, which is why the title says *can*.
 
 ## What if people don't notice?
 
-I left out one part of Bruenig's suggestion.
-He would collect the tax from custodians, who could pass it on as a management fee.
-In his words, “Most people probably wouldn't even notice.”
+Bruenig's version collects the tax from custodians, who pass it through as a management fee.
+“Most people probably wouldn't even notice.”
+Everything above assumes the opposite: people notice, calculate, and move.
 
-So far I have assumed precisely the opposite.
-If nobody responds, Bruenig's arithmetic is a much better guide to first-year collections.
-But there are two problems with relying on that assumption.
-
-First, how many people need to notice?
-One benefits manager who redesigns a plan can change the compensation of thousands of workers who have never read a fee disclosure.
-
-Second, suppose the fee really does escape everyone's attention.
-Go back to the 35-year-old at the beginning.
-The cost of the levy on the existing balance is still 19,172 dollars in today's money.
-I find it hard to see why failing to understand that cost should count in the policy's favor.
+Two problems with counting on inattention.
+First, the margin that matters is not millions of account holders reading fee disclosures.
+It is one benefits manager redesigning a plan, changing compensation for thousands of workers at a stroke.
+Second, take the 35-year-old from the start of this post.
+The levy on that existing balance costs 19,172 dollars in today's money whether you notice or not.
+A tax whose selling point is that the people paying it don't understand what it costs them is not obviously a good tax.
 
 ---
 
 **A note on the numbers.**
 I used both partners' current-job plans coded as 401(k)s in the full public SCF, summed positive balances by owner, and averaged over the five survey imputations using the family weights.
-I approximated brackets using 2021 household income, the standard deduction and the [2021 federal schedules](https://www.irs.gov/pub/irs-prior/f1040es--2021.pdf), treating joint filers as married and everyone else as single.
-This can overstate brackets, particularly for households with multiple tax returns or large deductions.
-For the rate-cut exercises I used 12% for the bottom group and 32%, 35% or 37% at the top.
-I set remaining years to zero for anyone already past the assumed spending age and counted only strict preferences for the brokerage account.
+Brackets are approximated from 2021 household income, the standard deduction and the [2021 federal schedules](https://www.irs.gov/pub/irs-prior/f1040es--2021.pdf), treating joint filers as married and everyone else as single; this can overstate brackets, particularly for households with multiple tax returns or large deductions.
+For the rate-cut exercises I used 12% for the bottom group and 32%, 35% or 37% at the top, set remaining years to zero for anyone past the assumed spending age, and counted only strict preferences for the brokerage account.
 Percentages may differ slightly from sums of rounded cells.
 
-The survey describes who owns the accounts.
-The decisions are my calculations under hypothetical rules.
-For the revenue exercise I add each partner’s regular and rollover IRA balances, use a common 20% income tax rate and 15% capital gains rate, and give owners already at or beyond the target age one year until spending. I assume the standard 10% penalty before 59½, allow annual decisions at integer ages, and ignore required minimum distributions. In the restricted-access case, workers can first exit their current plan at 60.
-I treat all balances as traditional, model the levy as a one-percentage-point reduction in annual return, and assume no state taxes, interim dividends, trading, or changes in future Social Security benefits.
-Taxable dividends and realized gains along the way would make the brokerage account less attractive.
-The 10% return is an illustration, and the annual tax is a thought experiment.
+For the revenue exercise I add each partner's regular and rollover IRA balances, use a common 20% income tax rate and 15% capital gains rate, and give owners at or beyond the target age one year until spending.
+Standard 10% penalty before 59½, annual decisions at integer ages, no required minimum distributions, all balances treated as traditional, the levy modeled as a one-percentage-point return reduction, no state taxes, interim dividends, trading, or changes in future Social Security benefits.
+In the restricted-access case, current-plan exit starts at 60.
+Taxable dividends along the way would make the brokerage account worse than shown; the 10% return is an illustration, and the annual tax is a thought experiment.
