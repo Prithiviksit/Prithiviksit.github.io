@@ -15,9 +15,9 @@ unlisted: true
 
 Zero. Or <span>$7,500</span>. Or, if I have a particularly accommodating employer, <span>$45,000</span>.
 
-Zero is the answer on the IRS website. In 2026, the amount a single person can contribute directly to a Roth IRA starts to fall at [<span>$153,000</span> of modified adjusted gross income](https://www.irs.gov/irb/2025-49_IRB) and reaches zero at <span>$168,000</span>. I’m comfortably disqualified.
+Zero is the direct-contribution answer. In 2026, the amount a single person can contribute directly to a Roth IRA starts to fall at [<span>$153,000</span> of modified adjusted gross income](https://www.irs.gov/irb/2025-49_IRB) and reaches zero at <span>$168,000</span>. I’m comfortably disqualified.
 
-On Monday I put [<span>$7,500</span>](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) into a traditional IRA. I take no deduction. On Tuesday, assuming the money has settled, I [convert it to a Roth IRA](https://www.irs.gov/taxtopics/tc309). There’s no income limit on conversions. Suppose I have no other IRAs and earn no interest overnight. I owe no tax on the conversion. I’ve already paid income tax on the <span>$7,500</span>. The money can now compound for thirty years, and I can take the whole thing out tax-free in retirement.
+On Monday I put [<span>$7,500</span>](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) into a traditional IRA. I take no deduction. On Tuesday, assuming the money has settled, I [convert it to a Roth IRA](https://www.irs.gov/taxtopics/tc309). There’s no income limit on conversions. Suppose I have no other IRAs and earn no interest overnight. I owe no tax on the conversion. I’ve already paid income tax on the <span>$7,500</span>. The money can now compound for thirty years, and I can take the whole thing out tax-free in retirement — a qualified distribution, since thirty years puts me past both 59½ and the five-year rule.
 
 That’s the **backdoor Roth IRA**. I’ve now used up my entire annual IRA contribution limit. Where do I get another <span>$37,500</span>?
 
@@ -30,7 +30,7 @@ From my paycheck, by way of my 401(k). Rollovers from a workplace plan don’t c
 | Room left for my additional after-tax contributions | <span>$37,500</span> |
 | Overall limit | <span>$72,000</span> |
 
-There are, confusingly, two ways to put money into a 401(k) after paying income tax on it. The earnings on a Roth contribution can come out tax-free. The earnings on an ordinary after-tax contribution are taxable when withdrawn.
+There are two ways to put money into a 401(k) after paying income tax on it. The earnings on a Roth contribution can come out tax-free in retirement. The earnings on an ordinary after-tax contribution are taxable when withdrawn.
 
 I make a <span>$37,500</span> ordinary after-tax contribution. Suppose my plan lets me [roll that money into a Roth IRA](https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans) while I’m still employed. I move it over before it earns anything. Add the original <span>$7,500</span> and I have <span>$45,000</span> in the IRA, with another <span>$24,500</span> still in the Roth 401(k). Alternatively, some employers will [convert the extra money inside the plan](https://www.irs.gov/retirement-plans/retirement-plans-faqs-on-designated-roth-accounts), so it ends up in the Roth 401(k) too.
 
@@ -51,7 +51,7 @@ We each make the same <span>$7,500</span> nondeductible IRA contribution and con
 
 The arithmetic is on [Form 8606](https://www.irs.gov/pub/irs-pdf/f8606.pdf). Under the [pro rata rule](https://www.fidelity.com/viewpoints/retirement/earn-too-much-contribute-Roth-IRA-conversion), the IRS pools your traditional IRAs, including traditional SEP and SIMPLE IRAs, even if you open a brand-new account for the occasion. Only a tenth of your <span>$75,000</span> has already been taxed. So only a tenth of the <span>$7,500</span> you convert escapes tax. You keep the remaining <span>$6,750</span> of tax basis for later. My old 401(k) stays out of the calculation altogether.
 
-I doubt anyone set out to design a retirement subsidy for people who leave accounts with former employers. So I went looking for the people who wrote the law.
+Nobody set out to design a retirement subsidy for people who leave accounts with former employers. So I went looking for the people who wrote the law.
 
 ## The American Dream and IRA Plus
 
@@ -67,11 +67,11 @@ That paragraph is the first half of the instructions for a backdoor Roth. Congre
 
 Roth himself tried to do almost the reverse. In [1999 he proposed](https://www.finance.senate.gov/chairmans-news/roth-authors-new-legislation-to-promote-secure-retirements/) abolishing the income limit on direct contributions while keeping a ceiling on conversions, albeit a generous one of <span>$1</span> million. There were two names on the bill the day he introduced it. We’ll meet the other senator shortly.
 
-The staff of the Joint Committee on Taxation, which estimates the revenue effects of tax legislation for Congress, offered a tidy solution. In [Senate testimony in 2001](https://www.finance.senate.gov/imo/media/doc/72267.pdf#page=68), the staff recommended scrapping both Roth income limits, removing the income limits on deductible IRAs and doing away with nondeductible contributions. Why keep a third option once everyone could choose between the other two?
+The staff of the Joint Committee on Taxation, which estimates the revenue effects of tax legislation for Congress, offered a tidy solution: In [Senate testimony in 2001](https://www.finance.senate.gov/imo/media/doc/72267.pdf#page=68), the staff recommended scrapping both Roth income limits, removing the income limits on deductible IRAs and doing away with nondeductible contributions. Why keep a third option once everyone could choose between the other two?
 
 In 2006 Congress found a use for exactly one item on that list. It needed to pay for lower taxes on dividends and capital gains.
 
-I realize I’ve skipped a step.
+I’ve skipped a step.
 
 ## David Blaine and the Senate Finance Committee
 
@@ -112,7 +112,7 @@ The trouble with my example is that I’ve given my taxpayer very little reason 
 
 There were plenty of takers. [IRS figures](https://www.irs.gov/pub/irs-soi/13inirafallbul.pdf#page=2) show that conversions jumped from <span>$6.8</span> billion in 2009 to <span>$64.8</span> billion in 2010. Those are dollars converted, including old savings. We can’t tell from that figure how many people put in fresh cash on Monday and moved it on Tuesday.
 
-There’s something a little odd about using my Monday-to-Tuesday transaction to pay for a tax cut. The Treasury collects exactly zero on Tuesday.
+There is something odd about using my Monday-to-Tuesday transaction to pay for a tax cut. The Treasury collects exactly zero on Tuesday.
 
 ## What would it have cost to let me skip Monday?
 
@@ -129,7 +129,7 @@ On page 5 of an [April 2006 report](https://www.cbpp.org/sites/default/files/arc
 | Lower the age for qualified withdrawals from 59½ to 58 | −14 |
 | Do all three | −4,535 |
 
-The age change looks like it wandered into the wrong article. I need it because the committee didn’t give us a row for lifting both ceilings alone.
+The age change looks like it wandered into the wrong article, but I need it because the committee didn’t give us a row for lifting both ceilings alone.
 
 Going from the second row to the last costs <span>$15</span> million. The age change by itself costs <span>$14</span> million. That leaves <span>$1</span> million, small enough to disappear in rounding. We can’t price the contribution change separately because the provisions may interact. These figures also predate the deal to wait until 2010. Still, where did the <span>$9.7</span> billion in the first row go?
 
@@ -147,7 +147,7 @@ I found no answer in the floor debates or the conference report. I can’t tell 
 
 Here’s my guess. Imagine defending the amendment on the Senate floor. You can say that people who owe the government income tax ought to be allowed to pay it early. Or you can say that you’d like to extend a tax exemption on investment income to people making a million dollars a year. The first speech more or less writes itself. Grassley gave it. Why volunteer to give the second?
 
-As it happens, somebody had volunteered. The other name on [William Roth’s 1999 bill](https://www.govinfo.gov/content/pkg/BILLS-106s646is/html/BILLS-106s646is.htm#:~:text=Repeal%20of%20AGI%20Limit%20on%20Contributions) was [Max Baucus](https://www.govinfo.gov/content/pkg/CREC-1999-03-17/pdf/CREC-1999-03-17.pdf#page=137). He’d told the Senate he wanted Americans to save more. You could favor giving everyone a Roth IRA and still find it quite a feat to pay for a tax cut by doing so.
+Somebody had volunteered. The other name on [William Roth’s 1999 bill](https://www.govinfo.gov/content/pkg/BILLS-106s646is/html/BILLS-106s646is.htm#:~:text=Repeal%20of%20AGI%20Limit%20on%20Contributions) was [Max Baucus](https://www.govinfo.gov/content/pkg/CREC-1999-03-17/pdf/CREC-1999-03-17.pdf#page=137). He’d told the Senate he wanted Americans to save more. You could favor giving everyone a Roth IRA and still find it quite a feat to pay for a tax cut by doing so.
 
 How much money was at stake in that second speech? There’s a curious entry in the committee’s annual figures. The new law was expected to cost <span>$154</span> million in 2009, a year before the ceiling came off.
 
@@ -157,7 +157,7 @@ Burman projected a loss to the Treasury of more than <span>$14</span> billion in
 
 Burman also ventured two predictions. Financial institutions would make the two steps easier, and Congress might dispense with the first step altogether as a “low-cost simplification measure.”
 
-Twenty years later, the financial institutions are comfortably ahead.
+Twenty years later, the financial institutions are ahead.
 
 They’ve also found a way to do much the same thing with <span>$37,500</span>. That story begins before there was a 401(k).
 
@@ -177,15 +177,15 @@ Some plans would do it. At others you could [take a check yourself](https://www.
 
 In 2014, [IRS Notice 2014-54](https://www.irs.gov/pub/irs-drop/n-14-54.pdf) made clear that a plan could send both payments directly and assign the whole <span>$20,000</span> of after-tax money to the Roth IRA. The notice devoted much of a page to explaining how someone with <span>$16,000</span> to spare could already do it.
 
-That’s how a rule about where to mail two checks helped turn an old thrift plan contribution into a mega backdoor Roth.
+A rule about where to mail two checks helped turn an old thrift plan contribution into a mega backdoor Roth.
 
 ## Should you tell your colleagues?
 
-Suppose I’ve just figured out how to get the extra <span>$37,500</span> into a Roth. I tell two colleagues over lunch. Both decide to do it too. I may have just made a fairly expensive mistake.
+Suppose I’ve just figured out how to get the extra <span>$37,500</span> into a Roth. I tell two colleagues over lunch. Both decide to do it too. I may have just made an expensive mistake.
 
 A private employer can offer the feature without matching a penny of the extra savings. [JPMorgan Chase’s 2025 benefits bulletin](https://www.jpmcbenefitsguide.com/content/dam/jpmorganchase/jpmc-benefits-guide/documents/2025-year-end-bulletin.pdf#page=9), for instance, announced a <span>$10,000</span> annual after-tax option with recurring Roth conversions and no match on those contributions.
 
-The employer still has to track the money separately and arrange the conversions. Then there’s the nondiscrimination test. For a typical private 401(k), the IRS cares how much different groups of employees actually put in. Offering everyone the same opportunity won’t suffice.
+The employer still has to track the money separately and arrange the conversions. Then there’s the nondiscrimination test. For a typical private 401(k), the test looks at how much different groups of employees actually put in. Offering everyone the same opportunity won’t suffice.
 
 Consider a plan with twenty employees classified as highly compensated and a hundred others. Everyone earns a 4% employer match. Assume the plan counts the match in its [actual contribution percentage test](https://www.law.cornell.edu/cfr/text/26/1.401%28m%29-2), nobody in the second group makes extra after-tax contributions, and no other amounts enter the test. With the second group averaging 4%, the first group can average up to 6%.
 
@@ -208,9 +208,9 @@ There are two straightforward ways to get rid of a backdoor. You can open the fr
 
 In 2014, Representative Dave Camp introduced a [tax reform bill](https://www.govinfo.gov/content/pkg/BILLS-113hr1ih/html/BILLS-113hr1ih.htm) that would have let people of any income contribute directly to Roth IRAs. It would also have ended new contributions to traditional IRAs.
 
-In 2021 the House tried the other approach. [Section 138311 of the Build Back Better Act](https://www.govinfo.gov/content/pkg/BILLS-117hr5376eh/html/BILLS-117hr5376eh.htm#:~:text=Rollovers%20and%20Conversions%20Limited%20to%20Taxable%20Amounts), as passed by the House, would have barred conversions of after-tax contributions in both IRAs and employer plans. The two backdoors that had taken so many different acts of Congress to assemble could be closed in a single subsection. Neither change became law.
+In 2021 the House tried the other approach. [Section 138311 of the Build Back Better Act](https://www.govinfo.gov/content/pkg/BILLS-117hr5376eh/html/BILLS-117hr5376eh.htm#:~:text=Rollovers%20and%20Conversions%20Limited%20to%20Taxable%20Amounts), as passed by the House, would have barred conversions of after-tax contributions in both IRAs and employer plans, and from 2032 would have barred all conversions for taxpayers above <span>$400,000</span> of taxable income (<span>$450,000</span> joint, <span>$425,000</span> head of household). The two backdoors that had taken so many different acts of Congress to assemble could be closed in a single subsection. Neither change became law.
 
-In between, Congress left us an unusually helpful piece of reading material. The [conference report on the 2017 tax bill](https://www.govinfo.gov/content/pkg/CRPT-115hrpt466/html/CRPT-115hrpt466.htm#:~:text=Although%20an%20individual%20with%20AGI%20exceeding%20certain%20limits) was explaining a change that would stop people from undoing a Roth conversion. In footnote 268 the authors went out of their way to explain that someone who earned too much to contribute to a Roth IRA could still contribute to a traditional IRA and convert it.
+In between, Congress left a helpful piece of reading material. The [conference report on the 2017 tax bill](https://www.govinfo.gov/content/pkg/CRPT-115hrpt466/html/CRPT-115hrpt466.htm#:~:text=Although%20an%20individual%20with%20AGI%20exceeding%20certain%20limits) was explaining a change that would stop people from undoing a Roth conversion. In footnote 268 the authors went out of their way to explain that someone who earned too much to contribute to a Roth IRA could still contribute to a traditional IRA and convert it — a quiet burial for the worry that the step-transaction doctrine would collapse Monday and Tuesday into a single, impermissible contribution.
 
 If you miss footnote 268, the point comes up again in footnote 269. It survives into footnote 276. And there it is again in footnote 277.
 
